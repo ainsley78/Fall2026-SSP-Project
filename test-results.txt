@@ -1,0 +1,29 @@
+test_chain_of_thought (test_project.ProjectTests.test_chain_of_thought) ... ok
+test_compare_names (test_project.ProjectTests.test_compare_names) ... ok
+test_compare_requirements (test_project.ProjectTests.test_compare_requirements) ... ok
+test_extract_kdes (test_project.ProjectTests.test_extract_kdes) ... sample: 1 of 1 requirements classified
+ok
+test_extract_kdes_retry (test_project.ProjectTests.test_extract_kdes_retry) ... sample: 1 of 1 requirements classified
+ok
+test_few_shot (test_project.ProjectTests.test_few_shot) ... ok
+test_map_rules (test_project.ProjectTests.test_map_rules) ... ok
+test_read_differences (test_project.ProjectTests.test_read_differences) ... ok
+test_read_documents (test_project.ProjectTests.test_read_documents) ... ok
+test_read_yaml (test_project.ProjectTests.test_read_yaml) ... ok
+test_run_hadolint (test_project.ProjectTests.test_run_hadolint) ... Processed 1 of 1 (0 failed)
+ok
+test_save_csv (test_project.ProjectTests.test_save_csv) ... ok
+test_save_llm_output (test_project.ProjectTests.test_save_llm_output) ... ok
+test_scan_checkpoint (test_project.ProjectTests.test_scan_checkpoint) ... Hadolint failed on bad/Dockerfile: invalid input
+Processed 2 of 2 (1 failed)
+Resuming with 1 saved batches
+Processed 2 of 2 (0 failed)
+Resuming with 1 saved batches
+Processed 2 of 2 (0 failed)
+ok
+test_zero_shot (test_project.ProjectTests.test_zero_shot) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.197s
+
+OK
