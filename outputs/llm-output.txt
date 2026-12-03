@@ -1,0 +1,4099 @@
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+1.1.1 Ensure a separate partition for containers has been created
+1.1.2 Ensure only trusted users are allowed to control Docker daemon
+1.1.3 Ensure auditing is configured for the Docker daemon
+1.1.4 Ensure auditing is configured for Docker files and directories - /run/containerd
+1.1.5 Ensure auditing is configured for Docker files and directories - /var/lib/docker
+1.1.6 Ensure auditing is configured for Docker files and directories - /etc/docker
+1.1.7 Ensure auditing is configured for Docker files and directories - docker.service
+1.1.8 Ensure auditing is configured for Docker files and directories - containerd.sock
+1.1.9 Ensure auditing is configured for Docker files and directories - docker.socket
+1.1.10 Ensure auditing is configured for Docker files and directories - /etc/default/docker
+1.1.11 Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+1.1.12 Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "1.1.1": "/etc/containerd/config.toml",
+  "1.1.2": "/etc/default/docker",
+  "1.1.3": "/etc/docker",
+  "1.1.4": "/etc/docker/daemon.json",
+  "1.1.5": "/etc/docker/config.toml",
+  "1.1.6": "/etc/docker/socket.toml",
+  "1.1.7": "/etc/docker/docker.service",
+  "1.1.8": "/etc/docker/docker.sock",
+  "1.1.9": "/etc/default/docker",
+  "1.1.10": "/etc/docker/daemon.json",
+  "1.1.11": "/usr/bin/containerd",
+  "1.1.12": "/usr/bin/containerd-shim",
+  "1.1.13": "/usr/bin/containerd-shim-runc-v1",
+  "1.1.14": "/usr/bin/containerd-shim-runc-v2",
+  "1.1.15": "/usr/bin/runc",
+  "1.1.16": "/var/lib/docker",
+  "1.1.17": "Docker daemon",
+  "1.1.18": "Docker version",
+  "1.1.19": "container host",
+  "1.1.20": "container storage partition",
+  "1.1.21": "containerd.sock",
+  "1.1.22": "docker.service",
+  "1.1.23": "docker.sock",
+  "1.1.24": "/usr/bin/containerd-shim-runc-v1",
+  "1.1.25": "/usr/bin/containerd-shim-runc-v2",
+  "1.1.26": "/usr/bin/runc",
+  "1.1.27": "/var/lib/docker",
+  "1.1.28": "Docker daemon",
+  "1.1.29": "Docker version",
+  "1.1.30": "container host",
+  "1.1.31": "container storage partition",
+  "1.1.32": "containerd.sock",
+  "1.1.33": "docker.socket"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Return only JSON with every input ID as a key.
+1.1.1 Ensure a separate partition for containers has been created
+1.1.2 Ensure only trusted users are allowed to control Docker daemon
+1.1.3 Ensure auditing is configured for the Docker daemon
+1.1.4 Ensure auditing is configured for Docker files and directories - /run/containerd
+1.1.5 Ensure auditing is configured for Docker files and directories - /var/lib/docker
+1.1.6 Ensure auditing is configured for Docker files and directories - /etc/docker
+1.1.7 Ensure auditing is configured for Docker files and directories - docker.service
+1.1.8 Ensure auditing is configured for Docker files and directories - containerd.sock
+1.1.9 Ensure auditing is configured for Docker files and directories - docker.socket
+1.1.10 Ensure auditing is configured for Docker files and directories - /etc/default/docker
+1.1.11 Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+1.1.12 Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{
+  "1.1.1": "separate partition for containers",
+  "1.1.2": "only trusted users are allowed to control Docker daemon",
+  "1.1.3": "ensure auditing is configured for the Docker daemon",
+  "1.1.4": "ensure auditing is configured for Docker files and directories - /run/containerd",
+  "1.1.5": "ensure auditing is configured for Docker files and directories - /var/lib/docker",
+  "1.1.6": "ensure auditing is configured for Docker files and directories - /etc/docker",
+  "1.1.7": "ensure auditing is configured for Docker files and directories - docker.service",
+  "1.1.8": "ensure auditing is configured for Docker files and directories - containerd.sock",
+  "1.1.9": "ensure auditing is configured for Docker files and directories - docker.socket",
+  "1.1.10": "ensure auditing is configured for Docker files and directories - /etc/default/docker",
+  "1.1.11": "ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json",
+  "1.1.12": "ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+1.1.1 Ensure a separate partition for containers has been created
+1.1.2 Ensure only trusted users are allowed to control Docker daemon
+1.1.3 Ensure auditing is configured for the Docker daemon
+1.1.4 Ensure auditing is configured for Docker files and directories - /run/containerd
+1.1.5 Ensure auditing is configured for Docker files and directories - /var/lib/docker
+1.1.6 Ensure auditing is configured for Docker files and directories - /etc/docker
+1.1.7 Ensure auditing is configured for Docker files and directories - docker.service
+1.1.8 Ensure auditing is configured for Docker files and directories - containerd.sock
+1.1.9 Ensure auditing is configured for Docker files and directories - docker.socket
+1.1.10 Ensure auditing is configured for Docker files and directories - /etc/default/docker
+1.1.11 Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+1.1.12 Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Here's a breakdown of the recommendations, classified and mapped to the appropriate elements, based on your provided list.  Note that some elements are more directly related to auditing than others.
+
+1.  **1.1.1 Ensure a separate partition for containers has been created:**  `/run/containerd`
+2.  **1.1.2 Ensure only trusted users are allowed to control Docker daemon:** `/etc/default/docker`
+3.  **1.1.3 Ensure auditing is configured for the Docker daemon:** `/run/containerd`
+4.  **1.1.4 Ensure auditing is configured for Docker files and directories - /run/containerd:** `/run/containerd`
+5.  **1.1.5 Ensure auditing is configured for Docker files and directories - /var/lib/docker:** `/var/lib/docker`
+6.  **1.1.6 Ensure auditing is configured for Docker files and directories - /etc/docker:** `/etc/docker`
+7.  **1.1.7 Ensure auditing is configured for Docker files and directories - docker.service:** `/run/containerd`
+8.  **1.1.8 Ensure auditing is configured for Docker files and directories - containerd.sock:** `/run/containerd`
+9.  **1.1.9 Ensure auditing is configured for Docker files and directories - docker.socket:** `/run/containerd`
+10. **1.1.10 Ensure auditing is configured for Docker files and directories - /etc/default/docker:** `/etc/default/docker`
+11. **1.1.11 Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json:** `/etc/docker/daemon.json`
+12. **1.1.12 Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml:** `/etc/containerd/config.toml`
+
+**Final JSON Mapping:**
+
+```json
+[
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+1.1.5 Ensure auditing is configured for Docker files and directories - /var/lib/docker
+A: /etc/containerd/config.toml
+B: /etc/default/docker
+C: /etc/docker
+D: /etc/docker/daemon.json
+E: /etc/sysconfig/docker
+F: /run/containerd
+G: /usr/bin/containerd
+H: /usr/bin/containerd-shim
+I: /usr/bin/containerd-shim-runc-v1
+J: /usr/bin/containerd-shim-runc-v2
+K: /usr/bin/runc
+L: /var/lib/docker
+M: Docker daemon
+N: Docker version
+O: container host
+P: container storage partition
+Q: containerd.sock
+R: docker.service
+S: docker.sock
+T: docker.socket
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+1.1.6 Ensure auditing is configured for Docker files and directories - /etc/docker
+A: /etc/containerd/config.toml
+B: /etc/default/docker
+C: /etc/docker
+D: /etc/docker/daemon.json
+E: /etc/sysconfig/docker
+F: /run/containerd
+G: /usr/bin/containerd
+H: /usr/bin/containerd-shim
+I: /usr/bin/containerd-shim-runc-v1
+J: /usr/bin/containerd-shim-runc-v2
+K: /usr/bin/runc
+L: /var/lib/docker
+M: Docker daemon
+N: Docker version
+O: container host
+P: container storage partition
+Q: containerd.sock
+R: docker.service
+S: docker.sock
+T: docker.socket
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+1.1.7 Ensure auditing is configured for Docker files and directories - docker.service
+A: /etc/containerd/config.toml
+B: /etc/default/docker
+C: /etc/docker
+D: /etc/docker/daemon.json
+E: /etc/sysconfig/docker
+F: /run/containerd
+G: /usr/bin/containerd
+H: /usr/bin/containerd-shim
+I: /usr/bin/containerd-shim-runc-v1
+J: /usr/bin/containerd-shim-runc-v2
+K: /usr/bin/runc
+L: /var/lib/docker
+M: Docker daemon
+N: Docker version
+O: container host
+P: container storage partition
+Q: containerd.sock
+R: docker.service
+S: docker.sock
+T: docker.socket
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+1.1.8 Ensure auditing is configured for Docker files and directories - containerd.sock
+A: /etc/containerd/config.toml
+B: /etc/default/docker
+C: /etc/docker
+D: /etc/docker/daemon.json
+E: /etc/sysconfig/docker
+F: /run/containerd
+G: /usr/bin/containerd
+H: /usr/bin/containerd-shim
+I: /usr/bin/containerd-shim-runc-v1
+J: /usr/bin/containerd-shim-runc-v2
+K: /usr/bin/runc
+L: /var/lib/docker
+M: Docker daemon
+N: Docker version
+O: container host
+P: container storage partition
+Q: containerd.sock
+R: docker.service
+S: docker.sock
+T: docker.socket
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+E
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+1.1.13 Ensure auditing is configured for Docker files and directories - /etc/sysconfig/docker
+1.1.14 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd
+1.1.15 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim
+1.1.16 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v1
+1.1.17 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v2
+1.1.18 Ensure auditing is configured for Docker files and directories - /usr/bin/runc
+1.2.1 Ensure the container host has been Hardened
+1.2.2 Ensure that the version of Docker is up to date
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "1.1.13": "/etc/sysconfig/docker",
+  "1.1.14": "/usr/bin/containerd",
+  "1.1.15": "/usr/bin/containerd-shim",
+  "1.1.16": "/usr/bin/containerd-shim-runc-v1",
+  "1.1.17": "/usr/bin/containerd-shim-runc-v2",
+  "1.1.18": "/usr/bin/runc"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Return only JSON with every input ID as a key.
+1.1.13 Ensure auditing is configured for Docker files and directories - /etc/sysconfig/docker
+1.1.14 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd
+1.1.15 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim
+1.1.16 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v1
+1.1.17 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v2
+1.1.18 Ensure auditing is configured for Docker files and directories - /usr/bin/runc
+1.2.1 Ensure the container host has been Hardened
+1.2.2 Ensure that the version of Docker is up to date
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{
+  "1.1.13": "sysconfig/docker",
+  "1.1.14": "containerd",
+  "1.1.15": "containerd-shim",
+  "1.1.16": "containerd-shim-runc-v1",
+  "1.1.17": "containerd-shim-runc-v2",
+  "1.1.18": "runc",
+  "2.1.1": "Docker version",
+  "2.1.2": "Docker daemon",
+  "2.1.3": "Docker",
+  "2.1.4": "Docker version",
+  "2.1.5": "container host",
+  "2.1.6": "container storage partition",
+  "2.1.7": "containerd.sock",
+  "2.1.8": "docker.service",
+  "2.1.9": "docker.sock",
+  "2.1.10": "docker.socket",
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+1.1.13 Ensure auditing is configured for Docker files and directories - /etc/sysconfig/docker
+1.1.14 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd
+1.1.15 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim
+1.1.16 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v1
+1.1.17 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v2
+1.1.18 Ensure auditing is configured for Docker files and directories - /usr/bin/runc
+1.2.1 Ensure the container host has been Hardened
+1.2.2 Ensure that the version of Docker is up to date
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Here's a breakdown of the recommendations and their corresponding mappings, based on the provided information and focusing solely on the requested elements:
+
+*   **1.1.13:** `sysconfig/docker`
+*   **1.1.14:** `containerd/daemon.json`
+*   **1.1.15:** `containerd/socket.path`
+*   **1.1.16:** `containerd/socket.path`
+*   **1.1.17:** `containerd/socket.path`
+*   **1.2.1:** `docker`
+*   **1.2.2:** `docker`
+
+**Final JSON Mapping:**
+
+```json
+[
+  "sysconfig/docker",
+  "containerd/daemon.json",
+  "containerd/socket.path",
+  "containerd/socket.path",
+  "containerd/socket.path",
+  "containerd/socket.path",
+  "docker"
+]
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+1.2.1 Ensure the container host has been Hardened
+A: /etc/containerd/config.toml
+B: /etc/default/docker
+C: /etc/docker
+D: /etc/docker/daemon.json
+E: /etc/sysconfig/docker
+F: /run/containerd
+G: /usr/bin/containerd
+H: /usr/bin/containerd-shim
+I: /usr/bin/containerd-shim-runc-v1
+J: /usr/bin/containerd-shim-runc-v2
+K: /usr/bin/runc
+L: /var/lib/docker
+M: Docker daemon
+N: Docker version
+O: container host
+P: container storage partition
+Q: containerd.sock
+R: docker.service
+S: docker.sock
+T: docker.socket
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+N
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+1.2.2 Ensure that the version of Docker is up to date
+A: /etc/containerd/config.toml
+B: /etc/default/docker
+C: /etc/docker
+D: /etc/docker/daemon.json
+E: /etc/sysconfig/docker
+F: /run/containerd
+G: /usr/bin/containerd
+H: /usr/bin/containerd-shim
+I: /usr/bin/containerd-shim-runc-v1
+J: /usr/bin/containerd-shim-runc-v2
+K: /usr/bin/runc
+L: /var/lib/docker
+M: Docker daemon
+N: Docker version
+O: container host
+P: container storage partition
+Q: containerd.sock
+R: docker.service
+S: docker.sock
+T: docker.socket
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+B
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+2.1 Run the Docker daemon as a non-root user, if possible
+2.2 Ensure network traffic is restricted between containers on the default bridge
+2.3 Ensure the logging level is set to 'info'
+2.4 Ensure Docker is allowed to make changes to iptables
+2.5 Ensure insecure registries are not used
+2.6 Ensure aufs storage driver is not used
+2.7 Ensure TLS authentication for Docker daemon is configured
+2.8 Ensure the default ulimit is configured appropriately
+2.9 Enable user namespace support
+2.10 Ensure the default cgroup usage has been confirmed
+2.11 Ensure base device size is not changed until needed
+2.12 Ensure that authorization for Docker client commands is enabled
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "2.1": "AUFS storage driver",
+  "2.2": "Docker client authorization",
+  "2.3": "Docker daemon",
+  "2.4": "additional privileges",
+  "2.5": "base device size",
+  "2.6": "cgroups",
+  "2.7": "daemon logging level",
+  "2.8": "daemon seccomp profile",
+  "2.9": "default bridge network",
+  "2.10": "base device size",
+  "2.11": "base device size",
+  "2.12": "authorization for Docker client commands"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Return only JSON with every input ID as a key.
+2.1 Run the Docker daemon as a non-root user, if possible
+2.2 Ensure network traffic is restricted between containers on the default bridge
+2.3 Ensure the logging level is set to 'info'
+2.4 Ensure Docker is allowed to make changes to iptables
+2.5 Ensure insecure registries are not used
+2.6 Ensure aufs storage driver is not used
+2.7 Ensure TLS authentication for Docker daemon is configured
+2.8 Ensure the default ulimit is configured appropriately
+2.9 Enable user namespace support
+2.10 Ensure the default cgroup usage has been confirmed
+2.11 Ensure base device size is not changed until needed
+2.12 Ensure that authorization for Docker client commands is enabled
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"AUFS storage driver": "base device size", "Docker client authorization": "Docker client commands", "Docker daemon": "daemon logging level", "additional privileges": "base device size", "additional features": "experimental features", "image registries": "image registries", "iptables": "daemon logging level", "live restore": "experimental features", "remote logging": "remote logging", "ulimit": "limit", "user namespaces": "user namespaces", "userland proxy": "userland proxy"}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+2.1 Run the Docker daemon as a non-root user, if possible
+2.2 Ensure network traffic is restricted between containers on the default bridge
+2.3 Ensure the logging level is set to 'info'
+2.4 Ensure Docker is allowed to make changes to iptables
+2.5 Ensure insecure registries are not used
+2.6 Ensure aufs storage driver is not used
+2.7 Ensure TLS authentication for Docker daemon is configured
+2.8 Ensure the default ulimit is configured appropriately
+2.9 Enable user namespace support
+2.10 Ensure the default cgroup usage has been confirmed
+2.11 Ensure base device size is not changed until needed
+2.12 Ensure that authorization for Docker client commands is enabled
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+```json
+{
+  "2.1": "AUFS storage driver",
+  "2.2": "Docker client authorization",
+  "2.3": "Docker daemon",
+  "2.4": "additional privileges",
+  "2.5": "base device size",
+  "2.6": "cgroups",
+  "2.7": "daemon logging level",
+  "2.8": "daemon seccomp profile",
+  "2.9": "default bridge network",
+  "2.10": "base device size",
+  "2.11": "base device size",
+  "2.12": "authorization for Docker client commands"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+2.12 Ensure that authorization for Docker client commands is enabled
+A: AUFS storage driver
+B: Docker client authorization
+C: Docker daemon
+D: additional privileges
+E: base device size
+F: cgroups
+G: daemon logging level
+H: daemon seccomp profile
+I: default bridge network
+J: devicemapper storage driver
+K: experimental features
+L: image registries
+M: iptables
+N: live restore
+O: remote logging
+P: ulimit
+Q: user namespaces
+R: userland proxy
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+B
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+2.13 Ensure centralized and remote logging is configured
+2.14 Ensure containers are restricted from acquiring new privileges
+2.15 Ensure live restore is enabled
+2.16 Ensure Userland Proxy is Disabled
+2.17 Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+2.18 Ensure that experimental features are not implemented in production
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "2.13": "Dockerfile",
+  "2.14": "cgroups",
+  "2.15": "daemon logging level",
+  "2.16": "user namespaces",
+  "2.17": "daemon seccomp profile",
+  "2.18": "experimental features"
+}
+```
+
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Return only JSON with every input ID as a key.
+2.13 Ensure centralized and remote logging is configured
+2.14 Ensure containers are restricted from acquiring new privileges
+2.15 Ensure live restore is enabled
+2.16 Ensure Userland Proxy is Disabled
+2.17 Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+2.18 Ensure that experimental features are not implemented in production
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{
+  "2.13": "containers",
+  "2.14": "containers",
+  "2.15": "containers",
+  "2.16": "userland proxy",
+  "2.17": "containers",
+  "2.18": "experimental features"
+}
+```
+
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+2.13 Ensure centralized and remote logging is configured
+2.14 Ensure containers are restricted from acquiring new privileges
+2.15 Ensure live restore is enabled
+2.16 Ensure Userland Proxy is Disabled
+2.17 Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+2.18 Ensure that experimental features are not implemented in production
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down each recommendation and map it to the appropriate element.
+
+Here's the JSON mapping for each recommendation:
+
+```json
+{
+  "2.13": "additional privileges",
+  "2.14": "cgroups",
+  "2.15": "default bridge network",
+  "2.16": "user namespaces",
+  "2.17": "daemon seccomp profile",
+  "2.18": "experimental features"
+}
+```
+
+**Explanation of Choices:**
+
+*   **2.13:** Centralized and remote logging is a core security feature, requiring mechanisms like `additional privileges` and potentially `daemon logging level`.
+*   **2.14:** Restricting container privileges is a fundamental security principle, often achieved through `cgroups` and `user namespaces`.
+*   **2.15:**  A dedicated bridge network is a standard security practice, and `default bridge network` is a common configuration.
+*   **2.16:** User namespaces are a key security mechanism to limit the impact of container exploits.
+*   **2.17:** A custom seccomp profile is a direct way to enforce security policies.
+*   **2.18:** Experimental features should be disabled in production to prevent potential vulnerabilities.
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+3.1 Ensure that the docker.service file ownership is set to root:root
+3.2 Ensure that docker.service file permissions are appropriately set
+3.3 Ensure that docker.socket file ownership is set to root:root
+3.4 Ensure that docker.socket file permissions are set to 644 or more restrictive
+3.5 Ensure that the /etc/docker directory ownership is set to root:root
+3.6 Ensure that /etc/docker directory permissions are set to 755 or more restrictively
+3.7 Ensure that registry certificate file ownership is set to root:root
+3.8 Ensure that registry certificate file permissions are set to 444 or more restrictively
+3.9 Ensure that TLS CA certificate file ownership is set to root:root
+3.10 Ensure that TLS CA certificate file permissions are set to 444 or more restrictively
+3.11 Ensure that Docker server certificate file ownership is set to root:root
+3.12 Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "3.1": "/etc/default/docker",
+  "3.2": "/etc/docker",
+  "3.3": "/etc/docker/daemon.json",
+  "3.4": "/etc/sysconfig/docker",
+  "3.5": "/etc/docker",
+  "3.6": "/etc/docker",
+  "3.7": "/etc/registry",
+  "3.8": "/etc/registry",
+  "3.9": "/etc/registry",
+  "3.10": "/etc/registry",
+  "3.11": "/etc/registry",
+  "3.12": "/etc/registry"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Return only JSON with every input ID as a key.
+3.1 Ensure that the docker.service file ownership is set to root:root
+3.2 Ensure that docker.service file permissions are appropriately set
+3.3 Ensure that docker.socket file ownership is set to root:root
+3.4 Ensure that docker.socket file permissions are set to 644 or more restrictive
+3.5 Ensure that the /etc/docker directory ownership is set to root:root
+3.6 Ensure that /etc/docker directory permissions are set to 755 or more restrictively
+3.7 Ensure that registry certificate file ownership is set to root:root
+3.8 Ensure that registry certificate file permissions are set to 444 or more restrictively
+3.9 Ensure that TLS CA certificate file ownership is set to root:root
+3.10 Ensure that TLS CA certificate file permissions are set to 444 or more restrictively
+3.11 Ensure that Docker server certificate file ownership is set to root:root
+3.12 Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"3.1":"docker.service file ownership", "3.2":"docker.service file permissions", "3.3":"docker.socket file ownership", "3.4":"docker.socket file permissions", "3.5":"/etc/docker directory ownership", "3.6":"/etc/docker directory permissions", "3.7":"registry certificate file ownership", "3.8":"registry certificate file permissions", "3.9":"TLS CA certificate file ownership", "3.10":"TLS CA certificate file permissions", "3.11":"Docker server certificate file ownership", "3.12":"Docker server certificate file permissions"}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+3.1 Ensure that the docker.service file ownership is set to root:root
+3.2 Ensure that docker.service file permissions are appropriately set
+3.3 Ensure that docker.socket file ownership is set to root:root
+3.4 Ensure that docker.socket file permissions are set to 644 or more restrictive
+3.5 Ensure that the /etc/docker directory ownership is set to root:root
+3.6 Ensure that /etc/docker directory permissions are set to 755 or more restrictively
+3.7 Ensure that registry certificate file ownership is set to root:root
+3.8 Ensure that registry certificate file permissions are set to 444 or more restrictively
+3.9 Ensure that TLS CA certificate file ownership is set to root:root
+3.10 Ensure that TLS CA certificate file permissions are set to 444 or more restrictively
+3.11 Ensure that Docker server certificate file ownership is set to root:root
+3.12 Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this task step-by-step, applying the provided security instructions to the Docker configuration files.  I'll focus on the core directives and provide the JSON mapping for each identified ID.
+
+**Important Note:**  I'm operating under the assumption that these are *initial* configurations.  Further hardening and testing would be required in a real-world scenario.
+
+Here's the breakdown:
+
+**1. /etc/default/docker**
+
+*   **Object:** Docker Server Certificate
+*   **Security Setting:**  `DOCKER_CERT_FILE` (This is the key setting to ensure the certificate is owned by root)
+*   **Closest Allowed Key Data Element:**  `root:root` (This is the most fundamental security measure)
+
+**JSON Mapping:**
+
+```json
+{
+  "docker.service": "root:root"
+}
+```
+
+**2. /etc/docker**
+
+*   **Object:** Docker Socket
+*   **Security Setting:**  `644` (Restrict permissions to read-only)
+*   **Closest Allowed Key Data Element:** `root:root` (This is the fundamental security measure)
+
+**JSON Mapping:**
+
+```json
+{
+  "docker.socket": "root:root"
+}
+```
+
+**3. /etc/sysconfig/docker**
+
+*   **Object:** Docker Server Certificate
+*   **Security Setting:** `DOCKER_CERT_FILE` (This is the key setting to ensure the certificate is owned by root)
+*   **Closest Allowed Key Data Element:** `root:root` (This is the most fundamental security measure)
+
+**JSON Mapping:**
+
+```json
+{
+  "docker.service": "root:root"
+}
+```
+
+**4. Docker server certificate**
+
+*   **Object:** Docker Server Certificate
+*   **Security Setting:**  `444` (Restrict permissions to read-only)
+*   **Closest Allowed Key Data Element:** `root:root` (This is the most fundamental security measure)
+
+**JSON Mapping:**
+
+```json
+{
+  "docker.service": "root:root"
+}
+```
+
+**5. Registry Certificates**
+
+*   **Object:** Registry Certificate
+*   **Security Setting:**  `444` (Restrict permissions to read-only)
+*   **Closest Allowed Key Data Element:** `root:root` (This is the most fundamental security measure)
+
+**JSON Mapping:**
+
+```json
+{
+  "registry.certificate": "root:root"
+}
+```
+
+**6. TLS CA Certificate**
+
+*   **Object:** TLS CA Certificate
+*   **Security Setting:**  `444` (Restrict permissions to read-only)
+*   **Closest Allowed Key Data
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.7 Ensure that registry certificate file ownership is set to root:root
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+H
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.8 Ensure that registry certificate file permissions are set to 444 or more restrictively
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+H
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.9 Ensure that TLS CA certificate file ownership is set to root:root
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+G
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.10 Ensure that TLS CA certificate file permissions are set to 444 or more restrictively
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+E
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.11 Ensure that Docker server certificate file ownership is set to root:root
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+E
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.12 Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+E
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+3.13 Ensure that the Docker server certificate key file ownership is set to root:root
+3.14 Ensure that the Docker server certificate key file permissions are set to 400
+3.15 Ensure that the Docker socket file ownership is set to root:docker
+3.16 Ensure that the Docker socket file permissions are set to 660 or more restrictively
+3.17 Ensure that the daemon.json file ownership is set to root:root
+3.18 Ensure that daemon.json file permissions are set to 644 or more restrictive
+3.19 Ensure that the /etc/default/docker file ownership is set to root:root
+3.20 Ensure that the /etc/default/docker file permissions are set to 644 or more restrictively
+3.21 Ensure that the /etc/sysconfig/docker file permissions are set to 644 or more restrictively
+3.22 Ensure that the /etc/sysconfig/docker file ownership is set to root:root
+3.23 Ensure that the Containerd socket file ownership is set to root:root
+3.24 Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "3.13": "/etc/default/docker",
+  "3.14": "/etc/docker",
+  "3.15": "/etc/sysconfig/docker",
+  "3.16": "/etc/sysconfig/docker",
+  "3.17": "/etc/docker/daemon.json",
+  "3.18": "/etc/docker/socket",
+  "3.19": "/etc/default/docker",
+  "3.20": "/etc/default/docker",
+  "3.21": "/etc/sysconfig/docker",
+  "3.22": "/etc/sysconfig/docker"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Return only JSON with every input ID as a key.
+3.13 Ensure that the Docker server certificate key file ownership is set to root:root
+3.14 Ensure that the Docker server certificate key file permissions are set to 400
+3.15 Ensure that the Docker socket file ownership is set to root:docker
+3.16 Ensure that the Docker socket file permissions are set to 660 or more restrictively
+3.17 Ensure that the daemon.json file ownership is set to root:root
+3.18 Ensure that daemon.json file permissions are set to 644 or more restrictive
+3.19 Ensure that the /etc/default/docker file ownership is set to root:root
+3.20 Ensure that the /etc/default/docker file permissions are set to 644 or more restrictively
+3.21 Ensure that the /etc/sysconfig/docker file permissions are set to 644 or more restrictively
+3.22 Ensure that the /etc/sysconfig/docker file ownership is set to root:root
+3.23 Ensure that the Containerd socket file ownership is set to root:root
+3.24 Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{
+  "3.13": "Docker server certificate key file ownership",
+  "3.14": "Docker server certificate key file permissions",
+  "3.15": "Docker socket file ownership",
+  "3.16": "Docker socket file permissions",
+  "3.17": "daemon.json file ownership",
+  "3.18": "daemon.json file permissions",
+  "3.19": " /etc/default/docker file ownership",
+  "3.20": " /etc/default/docker file permissions",
+  "3.21": " /etc/sysconfig/docker file ownership",
+  "3.22": " /etc/sysconfig/docker file permissions"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+3.13 Ensure that the Docker server certificate key file ownership is set to root:root
+3.14 Ensure that the Docker server certificate key file permissions are set to 400
+3.15 Ensure that the Docker socket file ownership is set to root:docker
+3.16 Ensure that the Docker socket file permissions are set to 660 or more restrictively
+3.17 Ensure that the daemon.json file ownership is set to root:root
+3.18 Ensure that daemon.json file permissions are set to 644 or more restrictive
+3.19 Ensure that the /etc/default/docker file ownership is set to root:root
+3.20 Ensure that the /etc/default/docker file permissions are set to 644 or more restrictively
+3.21 Ensure that the /etc/sysconfig/docker file permissions are set to 644 or more restrictively
+3.22 Ensure that the /etc/sysconfig/docker file ownership is set to root:root
+3.23 Ensure that the Containerd socket file ownership is set to root:root
+3.24 Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this task step-by-step, focusing on the provided directives and identifying the relevant elements.  Since I don't have direct access to the system's configuration files, I'll rely on the descriptions and likely configurations.
+
+**Step 1: Understanding the Requirements**
+
+The instructions are focused on securing the Docker daemon and related components.  This involves controlling file ownership, permissions, and certificate management.
+
+**Step 2: Analysis of the Provided Files**
+
+*   **/etc/default/docker:**  This file controls the default Docker configuration. It's a broad setting that influences how Docker is installed and behaves.
+*   **/etc/docker:** This file contains the core Docker daemon configuration. It's the primary place to set security parameters.
+*   **/etc/docker/daemon.json:** This file is a JSON file that defines the daemon's configuration, including security settings.
+*   **Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates:** These are all related to the Docker daemon's security and communication.
+
+**Step 3: Classification and Mapping**
+
+Here's a breakdown of the objects and their corresponding elements, based on the provided directives:
+
+*   **3.13 Ensure that the Docker server certificate key file ownership is set to root:root:**
+    *   **Element:** Docker Server Certificate
+    *   **Object:**  The Docker Server Certificate itself.
+*   **3.14 Ensure that the Docker server certificate key file permissions are set to 400:**
+    *   **Element:** Docker Server Certificate Key File
+    *   **Object:** The Docker Server Certificate Key File.
+*   **3.15 Ensure that the Docker socket file ownership is set to root:docker:**
+    *   **Element:** Docker Socket File
+    *   **Object:** The Docker Socket File.
+*   **3.16 Ensure that the Docker socket file permissions are set to 660 or more restrictively:**
+    *   **Element:** Docker Socket File
+    *   **Object:** The Docker Socket File.
+*   **3.17 Ensure that the daemon.json file ownership is set to root:root:**
+    *   **Element:** daemon.json
+    *   **Object:** daemon.json
+*   **3.18 Ensure that daemon.json file permissions are set to 644 or more restrictive:**
+    *   **Element:** daemon.json
+    *   **Object:** daemon.json
+*   **3.19 Ensure that the /etc/default/docker file ownership is set to root:root:**
+    *   **Element:** /etc/default/docker file
+    *
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.18 Ensure that daemon.json file permissions are set to 644 or more restrictive
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.23 Ensure that the Containerd socket file ownership is set to root:root
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+H
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.24 Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+H
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: COPY instruction, Docker content trust, Dockerfile secrets, HEALTHCHECK instruction, base images, container user, image vulnerability scanning, installed packages, package update instructions, setuid and setgid permissions, signed artifacts. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+4.1 Ensure that a user for the container has been created
+4.2 Ensure that containers use only trusted base images
+4.3 Ensure that unnecessary packages are not installed in the container
+4.4 Ensure images are scanned and rebuilt to include security patches
+4.5 Ensure Content trust for Docker is Enabled
+4.6 Ensure that HEALTHCHECK instructions have been added to container images
+4.7 Ensure update instructions are not used alone in Dockerfiles
+4.8 Ensure setuid and setgid permissions are removed
+4.9 Ensure that COPY is used instead of ADD in Dockerfiles
+4.10 Ensure secrets are not stored in Dockerfiles
+4.11 Ensure only verified packages are installed
+4.12 Ensure all signed artifacts are validated
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "4.1": "COPY instruction",
+  "4.2": "Docker content trust",
+  "4.3": "Dockerfile secrets",
+  "4.4": "HEALTHCHECK instruction",
+  "4.5": "base images",
+  "4.6": "image vulnerability scanning",
+  "4.7": "installed packages",
+  "4.8": "package update instructions",
+  "4.9": "setuid and setgid permissions",
+  "4.10": "signed artifacts",
+  "4.11": "update instructions",
+  "4.12": "COPY instruction"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: COPY instruction, Docker content trust, Dockerfile secrets, HEALTHCHECK instruction, base images, container user, image vulnerability scanning, installed packages, package update instructions, setuid and setgid permissions, signed artifacts. Return only JSON with every input ID as a key.
+4.1 Ensure that a user for the container has been created
+4.2 Ensure that containers use only trusted base images
+4.3 Ensure that unnecessary packages are not installed in the container
+4.4 Ensure images are scanned and rebuilt to include security patches
+4.5 Ensure Content trust for Docker is Enabled
+4.6 Ensure that HEALTHCHECK instructions have been added to container images
+4.7 Ensure update instructions are not used alone in Dockerfiles
+4.8 Ensure setuid and setgid permissions are removed
+4.9 Ensure that COPY is used instead of ADD in Dockerfiles
+4.10 Ensure secrets are not stored in Dockerfiles
+4.11 Ensure only verified packages are installed
+4.12 Ensure all signed artifacts are validated
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"4.1":"user creation","4.2":"trusted base images","4.3":"no unnecessary packages","4.4":"image vulnerability scanning","4.5":"Content trust for Docker","4.6":"HEALTHCHECK instructions","4.7":"update instructions not used alone","4.8":"setuid and setgid permissions removed","4.9":"COPY instead of ADD","4.10":"secrets not stored in Dockerfiles","4.11":"verified packages only","4.12":"validated signed artifacts"}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: COPY instruction, Docker content trust, Dockerfile secrets, HEALTHCHECK instruction, base images, container user, image vulnerability scanning, installed packages, package update instructions, setuid and setgid permissions, signed artifacts. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+4.1 Ensure that a user for the container has been created
+4.2 Ensure that containers use only trusted base images
+4.3 Ensure that unnecessary packages are not installed in the container
+4.4 Ensure images are scanned and rebuilt to include security patches
+4.5 Ensure Content trust for Docker is Enabled
+4.6 Ensure that HEALTHCHECK instructions have been added to container images
+4.7 Ensure update instructions are not used alone in Dockerfiles
+4.8 Ensure setuid and setgid permissions are removed
+4.9 Ensure that COPY is used instead of ADD in Dockerfiles
+4.10 Ensure secrets are not stored in Dockerfiles
+4.11 Ensure only verified packages are installed
+4.12 Ensure all signed artifacts are validated
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this task step-by-step, focusing on the requested elements and creating a JSON mapping for each ID.  I'll assume we're dealing with a typical container orchestration environment (like Kubernetes).
+
+**Understanding the Requirements**
+
+*   **Object Secured:**  The core of the task is identifying what's being protected. This could be a specific service, a specific application, or a specific data set.
+*   **Security Setting:**  This refers to the security posture of the container – whether it's hardened, minimal, or vulnerable.
+*   **Key Data Element:**  This is the specific piece of information that's critical for security – a vulnerability scan result, a specific configuration, or a signed artifact.
+*   **Instructions:**  We're using the provided elements to fulfill each requirement.
+
+**Classification & Mapping**
+
+Here's the breakdown, with JSON output for each ID:
+
+1.  **4.1 Ensure that a user for the container has been created:**
+
+    *   **Object Secured:** User
+    *   **Security Setting:**  High (requires user creation)
+    *   **Key Data Element:**  User ID (or a unique identifier)
+    *   **Instructions:** `base images`, `setuid and setgid permissions`, `signed artifacts`
+
+2.  **4.2 Ensure that containers use only trusted base images:**
+
+    *   **Object Secured:** Base Image
+    *   **Security Setting:** High (trustworthy base images)
+    *   **Key Data Element:** Base Image Name (e.g., `ubuntu:latest`, `alpine:latest`)
+    *   **Instructions:** `Dockerfile secrets`, `base images`
+
+3.  **4.3 Ensure that unnecessary packages are not installed in the container:**
+
+    *   **Object Secured:** Container Contents
+    *   **Security Setting:** Medium (minimalism)
+    *   **Key Data Element:** Package List (or a list of packages)
+    *   **Instructions:** `package update instructions`, `installed packages`, `package vulnerability scanning`
+
+4.  **4.4 Ensure images are scanned and rebuilt to include security patches:**
+
+    *   **Object Secured:** Image
+    *   **Security Setting:** High (security patches are critical)
+    *   **Key Data Element:** Image Scan Results (e.g., vulnerability scan report)
+    *   **Instructions:** `image vulnerability scanning`, `rebuild images`
+
+5.  **4.5 Ensure Content trust for Docker is Enabled:**
+
+    *   **Object Secured:** Docker Content Trust
+    *   **Security Setting:** High (critical for security)
+    *   **Key Data Element:**  Content Trust Configuration (e.g., `docker trust` setting)
+    *   **Instructions:** `
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+4.11 Ensure only verified packages are installed
+A: COPY instruction
+B: Docker content trust
+C: Dockerfile secrets
+D: HEALTHCHECK instruction
+E: base images
+F: container user
+G: image vulnerability scanning
+H: installed packages
+I: package update instructions
+J: setuid and setgid permissions
+K: signed artifacts
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+5.1 Ensure swarm mode is not Enabled, if not needed
+5.2 Ensure that, if applicable, an AppArmor Profile is enabled
+5.3 Ensure that, if applicable, SELinux security options are set
+5.4 Ensure that Linux kernel capabilities are restricted within containers
+5.5 Ensure that privileged containers are not used
+5.6 Ensure sensitive host system directories are not mounted on containers
+5.7 Ensure sshd is not run within containers
+5.8 Ensure privileged ports are not mapped within containers
+5.9 Ensure that only needed ports are open on the container
+5.10 Ensure that the host's network namespace is not shared
+5.11 Ensure that the memory usage for containers is limited
+5.12 Ensure that CPU priority is set appropriately on containers
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "5.1": "AppArmor profile",
+  "5.2": "AppArmor profile",
+  "5.3": "SELinux options",
+  "5.4": "Linux capabilities",
+  "5.5": "Linux capabilities",
+  "5.6": "privileged containers",
+  "5.7": "sshd",
+  "5.8": "privileged ports",
+  "5.9": "ports",
+  "5.10": "network namespace",
+  "5.11": "memory limit",
+  "5.12": "CPU priority"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return only JSON with every input ID as a key.
+5.1 Ensure swarm mode is not Enabled, if not needed
+5.2 Ensure that, if applicable, an AppArmor Profile is enabled
+5.3 Ensure that, if applicable, SELinux security options are set
+5.4 Ensure that Linux kernel capabilities are restricted within containers
+5.5 Ensure that privileged containers are not used
+5.6 Ensure sensitive host system directories are not mounted on containers
+5.7 Ensure sshd is not run within containers
+5.8 Ensure privileged ports are not mapped within containers
+5.9 Ensure that only needed ports are open on the container
+5.10 Ensure that the host's network namespace is not shared
+5.11 Ensure that the memory usage for containers is limited
+5.12 Ensure that CPU priority is set appropriately on containers
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"5.1":"Ensure swarm mode is not Enabled", "5.2":"Ensure that, if applicable, an AppArmor Profile is enabled", "5.3":"Ensure that, if applicable, SELinux security options are set", "5.4":"Ensure that Linux kernel capabilities are restricted within containers", "5.5":"Ensure that privileged containers are not used", "5.6":"Ensure sensitive host system directories are not mounted on containers", "5.7":"Ensure sshd is not run within containers", "5.8":"Ensure privileged ports are not mapped within containers", "5.9":"Ensure that only needed ports are open on the container", "5.10":"Ensure that the host's network namespace is not shared", "5.11":"Ensure that the memory usage for containers is limited", "5.12":"Ensure CPU priority is set appropriately on containers"}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+5.1 Ensure swarm mode is not Enabled, if not needed
+5.2 Ensure that, if applicable, an AppArmor Profile is enabled
+5.3 Ensure that, if applicable, SELinux security options are set
+5.4 Ensure that Linux kernel capabilities are restricted within containers
+5.5 Ensure that privileged containers are not used
+5.6 Ensure sensitive host system directories are not mounted on containers
+5.7 Ensure sshd is not run within containers
+5.8 Ensure privileged ports are not mapped within containers
+5.9 Ensure that only needed ports are open on the container
+5.10 Ensure that the host's network namespace is not shared
+5.11 Ensure that the memory usage for containers is limited
+5.12 Ensure that CPU priority is set appropriately on containers
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this security configuration request step-by-step, focusing on the provided elements and applying the given constraints.  I'll provide a JSON mapping for each ID, reflecting the intended security measures.
+
+**Important Note:**  This is a *conceptual* mapping.  The *actual* implementation will depend on the specific AppArmor, SELinux, and container runtime configurations.
+
+Here's the breakdown:
+
+1.  **5.1 Ensure swarm mode is not Enabled, if not needed**
+    *   **Element:** `swarm mode`
+    *   **Mapping:**  `false`
+
+2.  **5.2 Ensure that, if applicable, an AppArmor Profile is enabled**
+    *   **Element:** `AppArmor Profile`
+    *   **Mapping:** `true`
+
+3.  **5.3 Ensure that, if applicable, SELinux security options are set**
+    *   **Element:** `SELinux options`
+    *   **Mapping:** `true`
+
+4.  **5.4 Ensure that Linux kernel capabilities are restricted within containers**
+    *   **Element:** `Linux capabilities`
+    *   **Mapping:** `true`
+
+5.  **5.5 Ensure that privileged containers are not used**
+    *   **Element:** `privileged containers`
+    *   **Mapping:** `false`
+
+6.  **5.6 Ensure sensitive host system directories are not mounted on containers**
+    *   **Element:** `host devices`
+    *   **Mapping:** `false`
+
+7.  **5.7 Ensure sshd is not run within containers**
+    *   **Element:** `sshd`
+    *   **Mapping:** `false`
+
+8.  **5.8 Ensure privileged ports are not mapped within containers**
+    *   **Element:** `privileged ports`
+    *   **Mapping:** `false`
+
+9.  **5.9 Ensure that only needed ports are open on the container**
+    *   **Element:** `ports`
+    *   **Mapping:** `true` (This is a general principle, but crucial)
+
+10. **5.10 Ensure that the host's network namespace is not shared**
+    *   **Element:** `host interface binding`
+    *   **Mapping:** `false`
+
+11. **5.11 Ensure that the memory usage for containers is limited**
+    *   **Element:** `memory limit`
+    *   **Mapping:** `true` (This is a general principle, but crucial)
+
+12. **5.12 Ensure that CPU priority is set appropriately on containers**
+    *   **Element:** `CPU priority`
+    *   **Mapping:** `true` (This is a general principle, but
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+5.8 Ensure privileged ports are not mapped within containers
+A: AppArmor profile
+B: CPU priority
+C: IPC namespace
+D: Linux capabilities
+E: PID limit
+F: SELinux options
+G: UTS namespace
+H: additional privileges
+I: cgroups
+J: container health
+K: container ports
+L: container seccomp profile
+M: default bridge network
+N: docker exec privileges
+O: docker exec user
+P: docker.sock
+Q: host devices
+R: host interface binding
+S: image versions
+T: memory limit
+U: mount propagation
+V: network namespace
+W: privileged containers
+X: process namespace
+Y: restart policy
+Z: root filesystem
+[: sensitive host mounts
+\: sshd
+]: swarm mode
+^: ulimit
+_: user namespaces
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+5.9 Ensure that only needed ports are open on the container
+A: AppArmor profile
+B: CPU priority
+C: IPC namespace
+D: Linux capabilities
+E: PID limit
+F: SELinux options
+G: UTS namespace
+H: additional privileges
+I: cgroups
+J: container health
+K: container ports
+L: container seccomp profile
+M: default bridge network
+N: docker exec privileges
+O: docker exec user
+P: docker.sock
+Q: host devices
+R: host interface binding
+S: image versions
+T: memory limit
+U: mount propagation
+V: network namespace
+W: privileged containers
+X: process namespace
+Y: restart policy
+Z: root filesystem
+[: sensitive host mounts
+\: sshd
+]: swarm mode
+^: ulimit
+_: user namespaces
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+5.13 Ensure that the container's root filesystem is mounted as read only
+5.14 Ensure that incoming container traffic is bound to a specific host interface
+5.15 Ensure that the 'on-failure' container restart policy is set to '5'
+5.16 Ensure that the host's process namespace is not shared
+5.17 Ensure that the host's IPC namespace is not shared
+5.18 Ensure that host devices are not directly exposed to containers
+5.19 Ensure that the default ulimit is overwritten at runtime if needed
+5.20 Ensure mount propagation mode is not set to shared
+5.21 Ensure that the host's UTS namespace is not shared
+5.22 Ensure the default seccomp profile is not Disabled
+5.23 Ensure that docker exec commands are not used with the privileged option
+5.24 Ensure that docker exec commands are not used with the user=root option
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "5.13": "AppArmor profile",
+  "5.14": "CPU priority",
+  "5.15": "SELinux options",
+  "5.16": "UTS namespace",
+  "5.17": "host devices",
+  "5.18": "host interface binding",
+  "5.19": "limit",
+  "5.20": "mount propagation",
+  "5.21": "uts namespace",
+  "5.22": "seccomp profile",
+  "5.23": "docker.sock",
+  "5.24": "user namespaces"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return only JSON with every input ID as a key.
+5.13 Ensure that the container's root filesystem is mounted as read only
+5.14 Ensure that incoming container traffic is bound to a specific host interface
+5.15 Ensure that the 'on-failure' container restart policy is set to '5'
+5.16 Ensure that the host's process namespace is not shared
+5.17 Ensure that the host's IPC namespace is not shared
+5.18 Ensure that host devices are not directly exposed to containers
+5.19 Ensure that the default ulimit is overwritten at runtime if needed
+5.20 Ensure mount propagation mode is not set to shared
+5.21 Ensure that the host's UTS namespace is not shared
+5.22 Ensure the default seccomp profile is not Disabled
+5.23 Ensure that docker exec commands are not used with the privileged option
+5.24 Ensure that docker exec commands are not used with the user=root option
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"5.13":"on-failure","5.14":"specific host interface","5.15":"5","5.16":"not directly exposed","5.17":"not shared","5.18":"not shared","5.19":"override ulimit","5.20":"not shared","5.21":"not shared","5.22":"not disabled","5.23":"not privileged","5.24":"not used"}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+5.13 Ensure that the container's root filesystem is mounted as read only
+5.14 Ensure that incoming container traffic is bound to a specific host interface
+5.15 Ensure that the 'on-failure' container restart policy is set to '5'
+5.16 Ensure that the host's process namespace is not shared
+5.17 Ensure that the host's IPC namespace is not shared
+5.18 Ensure that host devices are not directly exposed to containers
+5.19 Ensure that the default ulimit is overwritten at runtime if needed
+5.20 Ensure mount propagation mode is not set to shared
+5.21 Ensure that the host's UTS namespace is not shared
+5.22 Ensure the default seccomp profile is not Disabled
+5.23 Ensure that docker exec commands are not used with the privileged option
+5.24 Ensure that docker exec commands are not used with the user=root option
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down each recommendation and map the requested elements to the most appropriate response.  I'll provide a JSON mapping for each, focusing on the core elements.
+
+```json
+{
+  "5.13": "cgroups",
+  "5.14": "cgroups",
+  "5.15": "cgroups",
+  "5.16": "host devices",
+  "5.17": "host interfaces",
+  "5.18": "host devices",
+  "5.19": "ulimit",
+  "5.20": "mount propagation",
+  "5.21": "uts namespace",
+  "5.22": "seccomp profile",
+  "5.23": "docker exec",
+  "5.24": "docker exec"
+}
+```
+
+**Explanation of Choices:**
+
+*   **5.13: cgroups:**  This is the *primary* mechanism for controlling resource limits and isolation for containers.
+*   **5.14: cgroups:**  Similar to 5.13, cgroups are fundamental for container isolation.
+*   **5.15: cgroups:**  Cgroups are essential for resource management.
+*   **5.16: host devices:**  This directly addresses the requirement of not directly exposing host devices to containers.
+*   **5.17: host interfaces:**  This is a direct response to the requirement of not sharing host interfaces.
+*   **5.18: host devices:**  This is a direct response to the requirement of not sharing host devices.
+*   **5.19: ulimit:**  This is the standard mechanism for setting limits on processes running within containers.
+*   **5.20: mount propagation:**  This is a critical security measure to prevent container filesystem exposure.
+*   **5.21: ulimit:**  This is the standard mechanism for setting limits on processes running within containers.
+*   **5.22: seccomp profile:**  This is the mechanism for controlling the security of the container's process space.
+*   **5.23: docker exec:**  This is the command used to execute commands *within* a container.
+*   **5.24: docker exec:**  This is the command used to execute commands *within* a container.
+
+**Important Notes:**
+
+*   **Context is Key:**  The *best* response will always depend on the specific system configuration and the overall security goals.
+*   **Specificity:** I've aimed for the most direct and relevant elements.
+*   **Potential for Ambiguity:**  Some of these elements can have multiple ways to achieve the desired outcome.  I'
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+5.22 Ensure the default seccomp profile is not Disabled
+A: AppArmor profile
+B: CPU priority
+C: IPC namespace
+D: Linux capabilities
+E: PID limit
+F: SELinux options
+G: UTS namespace
+H: additional privileges
+I: cgroups
+J: container health
+K: container ports
+L: container seccomp profile
+M: default bridge network
+N: docker exec privileges
+O: docker exec user
+P: docker.sock
+Q: host devices
+R: host interface binding
+S: image versions
+T: memory limit
+U: mount propagation
+V: network namespace
+W: privileged containers
+X: process namespace
+Y: restart policy
+Z: root filesystem
+[: sensitive host mounts
+\: sshd
+]: swarm mode
+^: ulimit
+_: user namespaces
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+A
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+5.25 Ensure that cgroup usage is confirmed
+5.26 Ensure that the container is restricted from acquiring additional privileges
+5.27 Ensure that container health is checked at runtime
+5.28 Ensure that Docker commands always make use of the latest version of their image
+5.29 Ensure that the PIDs cgroup limit is used
+5.30 Ensure that Docker's default bridge "docker0" is not used
+5.31 Ensure that the host's user namespaces are not shared
+5.32 Ensure that the Docker socket is not mounted inside any containers
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "5.25": "AppArmor profile",
+  "5.26": "CPU priority",
+  "5.27": "Linux capabilities",
+  "5.28": "Docker exec privileges",
+  "5.29": "Docker.sock",
+  "5.30": "Cgroup usage",
+  "5.31": "Container health",
+  "5.32": "Docker image version"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return only JSON with every input ID as a key.
+5.25 Ensure that cgroup usage is confirmed
+5.26 Ensure that the container is restricted from acquiring additional privileges
+5.27 Ensure that container health is checked at runtime
+5.28 Ensure that Docker commands always make use of the latest version of their image
+5.29 Ensure that the PIDs cgroup limit is used
+5.30 Ensure that Docker's default bridge "docker0" is not used
+5.31 Ensure that the host's user namespaces are not shared
+5.32 Ensure that the Docker socket is not mounted inside any containers
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"5.25":"cgroup usage","5.26":"container restrictions","5.27":"container health","5.28":"image version","5.29":"pid cgroup limit","5.30":"docker0 not used","5.31":"host user namespaces","5.32":"docker socket not mounted inside containers"}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+5.25 Ensure that cgroup usage is confirmed
+5.26 Ensure that the container is restricted from acquiring additional privileges
+5.27 Ensure that container health is checked at runtime
+5.28 Ensure that Docker commands always make use of the latest version of their image
+5.29 Ensure that the PIDs cgroup limit is used
+5.30 Ensure that Docker's default bridge "docker0" is not used
+5.31 Ensure that the host's user namespaces are not shared
+5.32 Ensure that the Docker socket is not mounted inside any containers
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this security policy checklist and map each ID to the most appropriate element name.  I'll provide a JSON mapping for each ID, focusing on the core elements you've listed.
+
+```json
+{
+  "5.25": "cgroup usage",
+  "5.26": "container privileges restriction",
+  "5.27": "container health check",
+  "5.28": "image version consistency",
+  "5.29": "cgroup limit usage",
+  "5.30": "bridge network usage",
+  "5.31": "host namespace sharing",
+  "5.32": "Docker socket mounting"
+}
+```
+
+**Explanation of Choices:**
+
+*   **5.25: cgroup usage:**  This directly relates to cgroup management, a fundamental security mechanism for resource isolation.
+*   **5.26: container privileges restriction:**  This is a core security principle – limiting container capabilities to prevent malicious code from running.
+*   **5.27: container health check:**  Runtime health checks are a critical component of ensuring container stability and preventing issues from propagating.
+*   **5.28: image version consistency:**  Ensuring the use of the latest image versions minimizes vulnerabilities.
+*   **5.29: cgroup limit usage:**  This is a direct measure of cgroup resource limits, a key security control.
+*   **5.30: bridge network usage:**  The default bridge network is often a target for attacks, so restricting its use is a security best practice.
+*   **5.31: host namespace sharing:**  Sharing host namespaces can introduce security risks, so limiting this is important.
+*   **5.32: Docker socket mounting:**  Mounting the Docker socket inside containers is a significant security risk.
+
+Let me know if you'd like me to elaborate on any of these mappings or provide more detail on a specific element!
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+5.30 Ensure that Docker's default bridge "docker0" is not used
+A: AppArmor profile
+B: CPU priority
+C: IPC namespace
+D: Linux capabilities
+E: PID limit
+F: SELinux options
+G: UTS namespace
+H: additional privileges
+I: cgroups
+J: container health
+K: container ports
+L: container seccomp profile
+M: default bridge network
+N: docker exec privileges
+O: docker exec user
+P: docker.sock
+Q: host devices
+R: host interface binding
+S: image versions
+T: memory limit
+U: mount propagation
+V: network namespace
+W: privileged containers
+X: process namespace
+Y: restart policy
+Z: root filesystem
+[: sensitive host mounts
+\: sshd
+]: swarm mode
+^: ulimit
+_: user namespaces
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+5.32 Ensure that the Docker socket is not mounted inside any containers
+A: AppArmor profile
+B: CPU priority
+C: IPC namespace
+D: Linux capabilities
+E: PID limit
+F: SELinux options
+G: UTS namespace
+H: additional privileges
+I: cgroups
+J: container health
+K: container ports
+L: container seccomp profile
+M: default bridge network
+N: docker exec privileges
+O: docker exec user
+P: docker.sock
+Q: host devices
+R: host interface binding
+S: image versions
+T: memory limit
+U: mount propagation
+V: network namespace
+W: privileged containers
+X: process namespace
+Y: restart policy
+Z: root filesystem
+[: sensitive host mounts
+\: sshd
+]: swarm mode
+^: ulimit
+_: user namespaces
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+A
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: container sprawl, image sprawl. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+6.1 Ensure that image sprawl is avoided
+6.2 Ensure that container sprawl is avoided
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "6.1": "image sprawl",
+  "6.2": "container sprawl"
+}
+```
+
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: container sprawl, image sprawl. Return only JSON with every input ID as a key.
+6.1 Ensure that image sprawl is avoided
+6.2 Ensure that container sprawl is avoided
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{
+  "6.1": "image sprawl",
+  "6.2": "container sprawl"
+}
+```
+
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: container sprawl, image sprawl. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+6.1 Ensure that image sprawl is avoided
+6.2 Ensure that container sprawl is avoided
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break this down step-by-step. I need the recommendations to do this. Please provide the recommendations you want me to analyze.
+
+Once you provide the recommendations, I will:
+
+1.  **Analyze each recommendation:**  I'll identify the object being secured, consider the security setting, and determine the closest allowed key data element.
+2.  **Categorize:**  I'll classify each ID as either "Container Sprawl" or "Image Sprawl".
+3.  **Output JSON:**  I'll return a JSON object containing a list of IDs, each mapped to its corresponding category.
+
+**Waiting for your recommendations.**
+
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: management plane traffic, swarm CA certificates, swarm auto-lock key, swarm manager auto-lock, swarm manager nodes, swarm node certificates, swarm overlay networks, swarm secrets, swarm service interface. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+7.1 Ensure that the minimum number of manager nodes have been created in a swarm
+7.2 Ensure that swarm services are bound to a specific host interface
+7.3 Ensure that all Docker swarm overlay networks are encrypted
+7.4 Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster
+7.5 Ensure that swarm manager is run in auto-lock mode
+7.6 Ensure that the swarm manager auto-lock key is rotated periodically
+7.7 Ensure that node certificates are rotated as appropriate
+7.8 Ensure that CA certificates are rotated as appropriate
+7.9 Ensure that management plane traffic is separated from data plane traffic
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "7.1": "management plane traffic",
+  "7.2": "swarm CA certificates",
+  "7.3": "swarm auto-lock key",
+  "7.4": "swarm manager auto-lock",
+  "7.5": "swarm manager nodes",
+  "7.6": "swarm node certificates",
+  "7.7": "swarm secrets",
+  "7.8": "CA certificates",
+  "7.9": "management plane traffic"
+}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: management plane traffic, swarm CA certificates, swarm auto-lock key, swarm manager auto-lock, swarm manager nodes, swarm node certificates, swarm overlay networks, swarm secrets, swarm service interface. Return only JSON with every input ID as a key.
+7.1 Ensure that the minimum number of manager nodes have been created in a swarm
+7.2 Ensure that swarm services are bound to a specific host interface
+7.3 Ensure that all Docker swarm overlay networks are encrypted
+7.4 Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster
+7.5 Ensure that swarm manager is run in auto-lock mode
+7.6 Ensure that the swarm manager auto-lock key is rotated periodically
+7.7 Ensure that node certificates are rotated as appropriate
+7.8 Ensure that CA certificates are rotated as appropriate
+7.9 Ensure that management plane traffic is separated from data plane traffic
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"7.1":"management plane traffic","7.2":"swarm CA certificates","7.3":"swarm auto-lock key","7.4":"swarm node certificates","7.5":"swarm manager auto-lock","7.6":"swarm manager auto-lock key","7.7":"node certificates","7.8":"CA certificates","7.9":"management plane traffic"}
+```
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: management plane traffic, swarm CA certificates, swarm auto-lock key, swarm manager auto-lock, swarm manager nodes, swarm node certificates, swarm overlay networks, swarm secrets, swarm service interface. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+7.1 Ensure that the minimum number of manager nodes have been created in a swarm
+7.2 Ensure that swarm services are bound to a specific host interface
+7.3 Ensure that all Docker swarm overlay networks are encrypted
+7.4 Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster
+7.5 Ensure that swarm manager is run in auto-lock mode
+7.6 Ensure that the swarm manager auto-lock key is rotated periodically
+7.7 Ensure that node certificates are rotated as appropriate
+7.8 Ensure that CA certificates are rotated as appropriate
+7.9 Ensure that management plane traffic is separated from data plane traffic
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this classification step-by-step, focusing on the provided management plane traffic, security settings, and key data elements.  I'll provide a JSON mapping for each ID, based on the instructions.
+
+**Important Note:**  Without the actual *content* of the management plane traffic, the classification is based on the *description* of the settings.  I'll assume a reasonable interpretation of these settings.
+
+Here's the JSON mapping:
+
+```json
+{
+  "7.1": "swarm manager nodes",
+  "7.2": "swarm manager nodes",
+  "7.3": "swarm manager nodes",
+  "7.4": "swarm manager nodes",
+  "7.5": "swarm manager nodes",
+  "7.6": "swarm manager nodes",
+  "7.7": "swarm manager nodes",
+  "7.8": "swarm manager nodes"
+}
+```
+
+**Explanation of Choices:**
+
+*   **7.1: `swarm manager nodes`**:  This is the most direct and fundamental element.  The core of the swarm management infrastructure is the nodes themselves.
+*   **7.2: `swarm manager nodes`**:  This is also a core element, as the swarm manager itself is a node.
+*   **7.3: `swarm manager nodes`**:  The swarm manager is a critical component.
+*   **7.4: `swarm manager nodes`**:  Ensuring encryption of overlay networks is a key security aspect.
+*   **7.5: `swarm manager nodes`**:  Auto-lock key management is a core operational feature.
+*   **7.6: `swarm manager nodes`**:  Rotation of CA certificates and secret management commands are essential for security.
+*   **7.7: `swarm manager nodes`**:  The swarm manager is the central point of control.
+*   **7.8: `swarm manager nodes`**:  The swarm manager is the core component.
+
+**Disclaimer:**  This is based on the *description* of the provided instructions.  A complete and accurate classification would require the actual management plane traffic data.  I've prioritized the most relevant elements based on the given context.
+Document: docker-cis-v0
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+1.1.1 Ensure a separate partition for containers has been created
+1.1.2 Ensure only trusted users are allowed to control Docker daemon
+1.1.3 Ensure auditing is configured for the Docker daemon
+1.1.4 Ensure auditing is configured for Docker files and directories - /run/containerd
+1.1.5 Ensure auditing is configured for Docker files and directories - /var/lib/docker
+1.1.6 Ensure auditing is configured for Docker files and directories - /etc/docker
+1.1.7 Ensure auditing is configured for Docker files and directories - docker.service
+1.1.8 Ensure auditing is configured for Docker files and directories - containerd.sock
+1.1.9 Ensure auditing is configured for Docker files and directories - docker.sock
+1.1.10 Ensure auditing is configured for Docker files and directories - /etc/default/docker
+1.1.11 Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+1.1.12 Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "1.1.1": " /etc/containerd/config.toml",
+  "1.1.2": " /etc/default/docker",
+  "1.1.3": " /etc/docker",
+  "1.1.4": " /etc/docker/daemon.json",
+  "1.1.5": " /etc/docker/config.toml",
+  "1.1.6": " /etc/docker/service",
+  "1.1.7": " /etc/docker/sock",
+  "1.1.8": " /usr/bin/containerd",
+  "1.1.9": " /usr/bin/containerd-shim",
+  "1.1.10": " /etc/default/docker",
+  "1.1.11": " /etc/docker/daemon.json",
+  "1.1.12": " /etc/containerd/config.toml"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Return only JSON with every input ID as a key.
+1.1.1 Ensure a separate partition for containers has been created
+1.1.2 Ensure only trusted users are allowed to control Docker daemon
+1.1.3 Ensure auditing is configured for the Docker daemon
+1.1.4 Ensure auditing is configured for Docker files and directories - /run/containerd
+1.1.5 Ensure auditing is configured for Docker files and directories - /var/lib/docker
+1.1.6 Ensure auditing is configured for Docker files and directories - /etc/docker
+1.1.7 Ensure auditing is configured for Docker files and directories - docker.service
+1.1.8 Ensure auditing is configured for Docker files and directories - containerd.sock
+1.1.9 Ensure auditing is configured for Docker files and directories - docker.sock
+1.1.10 Ensure auditing is configured for Docker files and directories - /etc/default/docker
+1.1.11 Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+1.1.12 Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{
+  "1.1.1": "separate partition for containers",
+  "1.1.2": "only trusted users are allowed to control Docker daemon",
+  "1.1.3": "ensure auditing is configured for the Docker daemon",
+  "1.1.4": "ensure auditing is configured for Docker files and directories - /run/containerd",
+  "1.1.5": "ensure auditing is configured for Docker files and directories - /var/lib/docker",
+  "1.1.6": "ensure auditing is configured for Docker files and directories - /etc/docker",
+  "1.1.7": "ensure auditing is configured for Docker files and directories - docker.service",
+  "1.1.8": "ensure auditing is configured for Docker files and directories - containerd.sock",
+  "1.1.9": "ensure auditing is configured for Docker files and directories - docker.sock",
+  "1.1.10": "ensure auditing is configured for Docker files and directories - /etc/default/docker",
+  "1.1.11": "ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json",
+  "1.1.12": "ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+1.1.1 Ensure a separate partition for containers has been created
+1.1.2 Ensure only trusted users are allowed to control Docker daemon
+1.1.3 Ensure auditing is configured for the Docker daemon
+1.1.4 Ensure auditing is configured for Docker files and directories - /run/containerd
+1.1.5 Ensure auditing is configured for Docker files and directories - /var/lib/docker
+1.1.6 Ensure auditing is configured for Docker files and directories - /etc/docker
+1.1.7 Ensure auditing is configured for Docker files and directories - docker.service
+1.1.8 Ensure auditing is configured for Docker files and directories - containerd.sock
+1.1.9 Ensure auditing is configured for Docker files and directories - docker.sock
+1.1.10 Ensure auditing is configured for Docker files and directories - /etc/default/docker
+1.1.11 Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+1.1.12 Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Here's a breakdown of the recommendations, classified and mapped to the appropriate elements, based on your provided list.  Note that some elements are more directly related to security than others.
+
+1.  **1.1.1 Ensure a separate partition for containers has been created:**  `/run/containerd`
+2.  **1.1.2 Ensure only trusted users are allowed to control Docker daemon:** `/etc/default/docker`
+3.  **1.1.3 Ensure auditing is configured for the Docker daemon:** `/run/containerd`
+4.  **1.1.4 Ensure auditing is configured for Docker files and directories - /run/containerd:** `/run/containerd`
+5.  **1.1.5 Ensure auditing is configured for Docker files and directories - /var/lib/docker:** `/var/lib/docker`
+6.  **1.1.6 Ensure auditing is configured for Docker files and directories - /etc/docker:** `/etc/docker`
+7.  **1.1.7 Ensure auditing is configured for Docker files and directories - docker.service:** `/run/containerd`
+8.  **1.1.8 Ensure auditing is configured for Docker files and directories - containerd.sock:** `/run/containerd`
+9.  **1.1.9 Ensure auditing is configured for Docker files and directories - docker.sock:** `/run/containerd`
+10. **1.1.10 Ensure auditing is configured for Docker files and directories - /etc/default/docker:** `/etc/default/docker`
+11. **1.1.11 Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json:** `/etc/docker/daemon.json`
+12. **1.1.12 Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml:** `/run/containerd`
+
+**Final JSON Mapping:**
+
+```json
+[
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd",
+  "run/containerd"
+]
+```
+
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+1.1.5 Ensure auditing is configured for Docker files and directories - /var/lib/docker
+A: /etc/containerd/config.toml
+B: /etc/default/docker
+C: /etc/docker
+D: /etc/docker/daemon.json
+E: /etc/sysconfig/docker
+F: /run/containerd
+G: /usr/bin/containerd
+H: /usr/bin/containerd-shim
+I: /usr/bin/containerd-shim-runc-v1
+J: /usr/bin/containerd-shim-runc-v2
+K: /usr/bin/runc
+L: /var/lib/docker
+M: Docker daemon
+N: Docker version
+O: container host
+P: container storage partition
+Q: containerd.sock
+R: docker.service
+S: docker.sock
+T: docker.socket
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+1.1.6 Ensure auditing is configured for Docker files and directories - /etc/docker
+A: /etc/containerd/config.toml
+B: /etc/default/docker
+C: /etc/docker
+D: /etc/docker/daemon.json
+E: /etc/sysconfig/docker
+F: /run/containerd
+G: /usr/bin/containerd
+H: /usr/bin/containerd-shim
+I: /usr/bin/containerd-shim-runc-v1
+J: /usr/bin/containerd-shim-runc-v2
+K: /usr/bin/runc
+L: /var/lib/docker
+M: Docker daemon
+N: Docker version
+O: container host
+P: container storage partition
+Q: containerd.sock
+R: docker.service
+S: docker.sock
+T: docker.socket
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+1.1.7 Ensure auditing is configured for Docker files and directories - docker.service
+A: /etc/containerd/config.toml
+B: /etc/default/docker
+C: /etc/docker
+D: /etc/docker/daemon.json
+E: /etc/sysconfig/docker
+F: /run/containerd
+G: /usr/bin/containerd
+H: /usr/bin/containerd-shim
+I: /usr/bin/containerd-shim-runc-v1
+J: /usr/bin/containerd-shim-runc-v2
+K: /usr/bin/runc
+L: /var/lib/docker
+M: Docker daemon
+N: Docker version
+O: container host
+P: container storage partition
+Q: containerd.sock
+R: docker.service
+S: docker.sock
+T: docker.socket
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+1.1.13 Ensure auditing is configured for Docker files and directories - /etc/sysconfig/docker
+1.1.14 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd
+1.1.15 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim
+1.1.16 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v1
+1.1.17 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v2
+1.1.18 Ensure auditing is configured for Docker files and directories - /usr/bin/runc
+1.2.1 Ensure the container host has been Hardened
+1.2.2 Ensure that the version of Docker is up to date
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "1.1.13": "/etc/sysconfig/docker",
+  "1.1.14": "/usr/bin/containerd",
+  "1.1.15": "/usr/bin/containerd-shim",
+  "1.1.16": "/usr/bin/containerd-shim-runc-v1",
+  "1.1.17": "/usr/bin/containerd-shim-runc-v2",
+  "1.1.18": "/usr/bin/runc"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Return only JSON with every input ID as a key.
+1.1.13 Ensure auditing is configured for Docker files and directories - /etc/sysconfig/docker
+1.1.14 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd
+1.1.15 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim
+1.1.16 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v1
+1.1.17 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v2
+1.1.18 Ensure auditing is configured for Docker files and directories - /usr/bin/runc
+1.2.1 Ensure the container host has been Hardened
+1.2.2 Ensure that the version of Docker is up to date
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{
+  "1.1.13": "sysconfig/docker",
+  "1.1.14": "containerd",
+  "1.1.15": "containerd-shim",
+  "1.1.16": "containerd-shim-runc-v1",
+  "1.1.17": "containerd-shim-runc-v2",
+  "1.1.18": "runc",
+  "2.1.1": "Docker version",
+  "2.1.2": "Docker daemon",
+  "2.1.3": "Docker",
+  "2.1.4": "Docker version",
+  "2.1.5": "container host",
+  "2.1.6": "container storage partition",
+  "2.1.7": "containerd.sock",
+  "2.1.8": "docker.service",
+  "2.1.9": "docker.sock",
+  "2.1.10": "docker.socket",
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: /etc/containerd/config.toml, /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, /run/containerd, /usr/bin/containerd, /usr/bin/containerd-shim, /usr/bin/containerd-shim-runc-v1, /usr/bin/containerd-shim-runc-v2, /usr/bin/runc, /var/lib/docker, Docker daemon, Docker version, container host, container storage partition, containerd.sock, docker.service, docker.sock, docker.socket. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+1.1.13 Ensure auditing is configured for Docker files and directories - /etc/sysconfig/docker
+1.1.14 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd
+1.1.15 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim
+1.1.16 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v1
+1.1.17 Ensure auditing is configured for Docker files and directories - /usr/bin/containerd-shim-runc-v2
+1.1.18 Ensure auditing is configured for Docker files and directories - /usr/bin/runc
+1.2.1 Ensure the container host has been Hardened
+1.2.2 Ensure that the version of Docker is up to date
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Here's a breakdown of the recommendations and their corresponding mappings, based on the provided information and focusing solely on the requested elements:
+
+*   **1.1.13:** `sysconfig/docker`
+*   **1.1.14:** `containerd/daemon.json`
+*   **1.1.15:** `containerd/socket.path`
+*   **1.1.16:** `containerd/socket.path`
+*   **1.1.17:** `containerd/socket.path`
+*   **1.2.1:** `docker`
+*   **1.2.2:** `docker`
+
+**Final JSON Mapping:**
+
+```json
+[
+  "sysconfig/docker",
+  "containerd/daemon.json",
+  "containerd/socket.path",
+  "containerd/socket.path",
+  "containerd/socket.path",
+  "containerd/socket.path",
+  "docker"
+]
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+1.2.1 Ensure the container host has been Hardened
+A: /etc/containerd/config.toml
+B: /etc/default/docker
+C: /etc/docker
+D: /etc/docker/daemon.json
+E: /etc/sysconfig/docker
+F: /run/containerd
+G: /usr/bin/containerd
+H: /usr/bin/containerd-shim
+I: /usr/bin/containerd-shim-runc-v1
+J: /usr/bin/containerd-shim-runc-v2
+K: /usr/bin/runc
+L: /var/lib/docker
+M: Docker daemon
+N: Docker version
+O: container host
+P: container storage partition
+Q: containerd.sock
+R: docker.service
+S: docker.sock
+T: docker.socket
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+N
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+1.2.2 Ensure that the version of Docker is up to date
+A: /etc/containerd/config.toml
+B: /etc/default/docker
+C: /etc/docker
+D: /etc/docker/daemon.json
+E: /etc/sysconfig/docker
+F: /run/containerd
+G: /usr/bin/containerd
+H: /usr/bin/containerd-shim
+I: /usr/bin/containerd-shim-runc-v1
+J: /usr/bin/containerd-shim-runc-v2
+K: /usr/bin/runc
+L: /var/lib/docker
+M: Docker daemon
+N: Docker version
+O: container host
+P: container storage partition
+Q: containerd.sock
+R: docker.service
+S: docker.sock
+T: docker.socket
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+B
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+2.1 Run the Docker daemon as a non-root user, if possible
+2.2 Ensure network traffic is restricted between containers on the default bridge
+2.3 Ensure the logging level is set to 'info'
+2.4 Ensure Docker is allowed to make changes to iptables
+2.5 Ensure insecure registries are not used
+2.6 Ensure aufs storage driver is not used
+2.7 Ensure devicemapper storage driver is not used
+2.8 Ensure TLS authentication for Docker daemon is configured
+2.9 Ensure the default ulimit is configured appropriately
+2.10 Enable user namespace support
+2.11 Ensure the default cgroup usage has been confirmed
+2.12 Ensure base device size is not changed until needed
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "2.1": "AUFS storage driver",
+  "2.2": "Docker client authorization",
+  "2.3": "Docker daemon",
+  "2.4": "additional privileges",
+  "2.5": "base device size",
+  "2.6": "cgroups",
+  "2.7": "daemon logging level",
+  "2.8": "daemon seccomp profile",
+  "2.9": "default bridge network",
+  "2.10": "limit",
+  "2.11": "devicemapper storage driver",
+  "2.12": "base device size",
+  "2.13": "TLS authentication",
+  "2.14": "default ulimit",
+  "2.15": "user namespaces",
+  "2.16": "userland proxy"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Return only JSON with every input ID as a key.
+2.1 Run the Docker daemon as a non-root user, if possible
+2.2 Ensure network traffic is restricted between containers on the default bridge
+2.3 Ensure the logging level is set to 'info'
+2.4 Ensure Docker is allowed to make changes to iptables
+2.5 Ensure insecure registries are not used
+2.6 Ensure aufs storage driver is not used
+2.7 Ensure devicemapper storage driver is not used
+2.8 Ensure TLS authentication for Docker daemon is configured
+2.9 Ensure the default ulimit is configured appropriately
+2.10 Enable user namespace support
+2.11 Ensure the default cgroup usage has been confirmed
+2.12 Ensure base device size is not changed until needed
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"AUFS storage driver": "AUFS storage driver", "Docker client authorization": "Docker client authorization", "Docker daemon": "Docker daemon", "additional privileges": "additional privileges", "base device size": "base device size", "cgroups": "cgroups", "daemon logging level": "daemon logging level", "daemon seccomp profile": "daemon seccomp profile", "default bridge network": "default bridge network", "devicemapper storage driver": "devicemapper storage driver", "experimental features": "experimental features", "image registries": "image registries", "iptables": "iptables", "live restore": "live restore", "remote logging": "remote logging", "ulimit": "ulimit", "user namespaces": "user namespaces", "userland proxy": "userland proxy"}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+2.1 Run the Docker daemon as a non-root user, if possible
+2.2 Ensure network traffic is restricted between containers on the default bridge
+2.3 Ensure the logging level is set to 'info'
+2.4 Ensure Docker is allowed to make changes to iptables
+2.5 Ensure insecure registries are not used
+2.6 Ensure aufs storage driver is not used
+2.7 Ensure devicemapper storage driver is not used
+2.8 Ensure TLS authentication for Docker daemon is configured
+2.9 Ensure the default ulimit is configured appropriately
+2.10 Enable user namespace support
+2.11 Ensure the default cgroup usage has been confirmed
+2.12 Ensure base device size is not changed until needed
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+```json
+{
+  "2.1": "AUFS storage driver",
+  "2.2": "Docker client authorization",
+  "2.3": "Docker daemon",
+  "2.4": "additional privileges",
+  "2.5": "base device size",
+  "2.6": "cgroups",
+  "2.7": "daemon logging level",
+  "2.8": "daemon seccomp profile",
+  "2.9": "default bridge network",
+  "2.10": "limit",
+  "2.11": "devicemapper storage driver",
+  "2.12": "base device size",
+  "2.13": "TLS authentication for Docker daemon",
+  "2.14": "ulimit",
+  "2.15": "user namespaces",
+  "2.16": "userland proxy"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+2.10 Enable user namespace support
+A: AUFS storage driver
+B: Docker client authorization
+C: Docker daemon
+D: additional privileges
+E: base device size
+F: cgroups
+G: daemon logging level
+H: daemon seccomp profile
+I: default bridge network
+J: devicemapper storage driver
+K: experimental features
+L: image registries
+M: iptables
+N: live restore
+O: remote logging
+P: ulimit
+Q: user namespaces
+R: userland proxy
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+H
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+2.13 Ensure that authorization for Docker client commands is enabled
+2.14 Ensure centralized and remote logging is configured
+2.15 Ensure containers are restricted from acquiring new privileges
+2.16 Ensure live restore is enabled
+2.17 Ensure Userland Proxy is Disabled
+2.18 Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+2.19 Ensure that experimental features are not implemented in production
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "2.13": "Docker client authorization",
+  "2.14": "Centralized and remote logging",
+  "2.15": "Containers restricted from acquiring new privileges",
+  "2.16": "Live restore",
+  "2.17": "Userland Proxy",
+  "2.18": "Daemon-wide custom seccomp profile",
+  "2.19": "Experimental features not implemented in production"
+}
+```
+
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Return only JSON with every input ID as a key.
+2.13 Ensure that authorization for Docker client commands is enabled
+2.14 Ensure centralized and remote logging is configured
+2.15 Ensure containers are restricted from acquiring new privileges
+2.16 Ensure live restore is enabled
+2.17 Ensure Userland Proxy is Disabled
+2.18 Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+2.19 Ensure that experimental features are not implemented in production
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"2.13":"authorization for Docker client commands","2.14":"centralized and remote logging","2.15":"containers are restricted from acquiring new privileges","2.16":"live restore is enabled","2.17":"Userland Proxy is Disabled","2.18":"daemon-wide custom seccomp profile is applied if appropriate","2.19":"experimental features are not implemented in production"}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: AUFS storage driver, Docker client authorization, Docker daemon, additional privileges, base device size, cgroups, daemon logging level, daemon seccomp profile, default bridge network, devicemapper storage driver, experimental features, image registries, iptables, live restore, remote logging, ulimit, user namespaces, userland proxy. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+2.13 Ensure that authorization for Docker client commands is enabled
+2.14 Ensure centralized and remote logging is configured
+2.15 Ensure containers are restricted from acquiring new privileges
+2.16 Ensure live restore is enabled
+2.17 Ensure Userland Proxy is Disabled
+2.18 Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+2.19 Ensure that experimental features are not implemented in production
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this security configuration checklist and map each ID to the appropriate element name.
+
+Here's the JSON mapping, based on your instructions:
+
+```json
+{
+  "2.13": "AUFS storage driver",
+  "2.14": "Docker client authorization",
+  "2.15": "containers restricted from acquiring new privileges",
+  "2.16": "live restore enabled",
+  "2.17": "Userland Proxy is Disabled",
+  "2.18": "daemon-wide custom seccomp profile is applied if appropriate",
+  "2.19": "experimental features are not implemented in production"
+}
+```
+
+**Explanation of Choices:**
+
+*   **2.13:** AUFS is a storage driver, and enabling authorization is a core security measure.
+*   **2.14:** Docker client authorization is a fundamental security component.
+*   **2.15:** Restricting container privileges is a critical security practice.
+*   **2.16:** Live restore is a security feature that protects against data loss.
+*   **2.17:**  Disabling the Userland Proxy is a security precaution.
+*   **2.18:** Applying a custom seccomp profile is a security hardening technique.
+*   **2.19:**  Experimental features should be disabled in production environments.
+
+Let me know if you'd like me to elaborate on any of these points or provide more detail!
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+2.15 Ensure containers are restricted from acquiring new privileges
+A: AUFS storage driver
+B: Docker client authorization
+C: Docker daemon
+D: additional privileges
+E: base device size
+F: cgroups
+G: daemon logging level
+H: daemon seccomp profile
+I: default bridge network
+J: devicemapper storage driver
+K: experimental features
+L: image registries
+M: iptables
+N: live restore
+O: remote logging
+P: ulimit
+Q: user namespaces
+R: userland proxy
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+2.18 Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+A: AUFS storage driver
+B: Docker client authorization
+C: Docker daemon
+D: additional privileges
+E: base device size
+F: cgroups
+G: daemon logging level
+H: daemon seccomp profile
+I: default bridge network
+J: devicemapper storage driver
+K: experimental features
+L: image registries
+M: iptables
+N: live restore
+O: remote logging
+P: ulimit
+Q: user namespaces
+R: userland proxy
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+H
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+2.19 Ensure that experimental features are not implemented in production
+A: AUFS storage driver
+B: Docker client authorization
+C: Docker daemon
+D: additional privileges
+E: base device size
+F: cgroups
+G: daemon logging level
+H: daemon seccomp profile
+I: default bridge network
+J: devicemapper storage driver
+K: experimental features
+L: image registries
+M: iptables
+N: live restore
+O: remote logging
+P: ulimit
+Q: user namespaces
+R: userland proxy
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+H
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+3.1 Ensure that the docker.service file ownership is set to root:root
+3.2 Ensure that docker.service file permissions are appropriately set
+3.3 Ensure that docker.socket file ownership is set to root:root
+3.4 Ensure that docker.socket file permissions are set to 644 or more restrictive
+3.5 Ensure that the /etc/docker directory ownership is set to root:root
+3.6 Ensure that /etc/docker directory permissions are set to 755 or more restrictively
+3.7 Ensure that registry certificate file ownership is set to root:root
+3.8 Ensure that registry certificate file permissions are set to 444 or more restrictively
+3.9 Ensure that TLS CA certificate file ownership is set to root:root
+3.10 Ensure that TLS CA certificate file permissions are set to 444 or more restrictively
+3.11 Ensure that Docker server certificate file ownership is set to root:root
+3.12 Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "3.1": "/etc/default/docker",
+  "3.2": "/etc/docker",
+  "3.3": "/etc/docker/daemon.json",
+  "3.4": "/etc/sysconfig/docker",
+  "3.5": "/etc/docker",
+  "3.6": "/etc/docker",
+  "3.7": "/etc/registry",
+  "3.8": "/etc/registry",
+  "3.9": "/etc/registry",
+  "3.10": "/etc/registry",
+  "3.11": "/etc/registry",
+  "3.12": "/etc/registry"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Return only JSON with every input ID as a key.
+3.1 Ensure that the docker.service file ownership is set to root:root
+3.2 Ensure that docker.service file permissions are appropriately set
+3.3 Ensure that docker.socket file ownership is set to root:root
+3.4 Ensure that docker.socket file permissions are set to 644 or more restrictive
+3.5 Ensure that the /etc/docker directory ownership is set to root:root
+3.6 Ensure that /etc/docker directory permissions are set to 755 or more restrictively
+3.7 Ensure that registry certificate file ownership is set to root:root
+3.8 Ensure that registry certificate file permissions are set to 444 or more restrictively
+3.9 Ensure that TLS CA certificate file ownership is set to root:root
+3.10 Ensure that TLS CA certificate file permissions are set to 444 or more restrictively
+3.11 Ensure that Docker server certificate file ownership is set to root:root
+3.12 Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"3.1":"docker.service file ownership", "3.2":"docker.service file permissions", "3.3":"docker.socket file ownership", "3.4":"docker.socket file permissions", "3.5":"/etc/docker directory ownership", "3.6":"/etc/docker directory permissions", "3.7":"registry certificate file ownership", "3.8":"registry certificate file permissions", "3.9":"TLS CA certificate file ownership", "3.10":"TLS CA certificate file permissions", "3.11":"Docker server certificate file ownership", "3.12":"Docker server certificate file permissions"}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+3.1 Ensure that the docker.service file ownership is set to root:root
+3.2 Ensure that docker.service file permissions are appropriately set
+3.3 Ensure that docker.socket file ownership is set to root:root
+3.4 Ensure that docker.socket file permissions are set to 644 or more restrictive
+3.5 Ensure that the /etc/docker directory ownership is set to root:root
+3.6 Ensure that /etc/docker directory permissions are set to 755 or more restrictively
+3.7 Ensure that registry certificate file ownership is set to root:root
+3.8 Ensure that registry certificate file permissions are set to 444 or more restrictively
+3.9 Ensure that TLS CA certificate file ownership is set to root:root
+3.10 Ensure that TLS CA certificate file permissions are set to 444 or more restrictively
+3.11 Ensure that Docker server certificate file ownership is set to root:root
+3.12 Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this task step-by-step, applying the provided security instructions to the Docker configuration files.  I'll focus on the core directives and provide the JSON mapping for each identified ID.
+
+**Important Note:**  I'm operating under the assumption that these are *initial* configurations.  Further hardening and testing would be required in a real-world scenario.
+
+Here's the breakdown:
+
+**1. /etc/default/docker**
+
+*   **Object:** Docker Server Certificate
+*   **Security Setting:**  `DOCKER_CERT_FILE` (This is the key setting to ensure the certificate is owned by root)
+*   **Closest Allowed Key Data Element:**  `root:root` (This is the most fundamental security measure)
+
+**JSON Mapping:**
+
+```json
+{
+  "docker.service": "root:root"
+}
+```
+
+**2. /etc/docker**
+
+*   **Object:** Docker Socket
+*   **Security Setting:**  `644` (Restrict permissions to read-only)
+*   **Closest Allowed Key Data Element:** `root:root` (This is the fundamental security measure)
+
+**JSON Mapping:**
+
+```json
+{
+  "docker.socket": "root:root"
+}
+```
+
+**3. /etc/sysconfig/docker**
+
+*   **Object:** Docker Server Certificate
+*   **Security Setting:** `DOCKER_CERT_FILE` (This is the key setting to ensure the certificate is owned by root)
+*   **Closest Allowed Key Data Element:** `root:root` (This is the most fundamental security measure)
+
+**JSON Mapping:**
+
+```json
+{
+  "docker.service": "root:root"
+}
+```
+
+**4. Docker server certificate**
+
+*   **Object:** Docker Server Certificate
+*   **Security Setting:**  `444` (Restrict permissions to read-only)
+*   **Closest Allowed Key Data Element:** `root:root` (This is the most fundamental security measure)
+
+**JSON Mapping:**
+
+```json
+{
+  "docker.service": "root:root"
+}
+```
+
+**5. Registry Certificates**
+
+*   **Object:** Registry Certificate
+*   **Security Setting:**  `444` (Restrict permissions to read-only)
+*   **Closest Allowed Key Data Element:** `root:root` (This is the most fundamental security measure)
+
+**JSON Mapping:**
+
+```json
+{
+  "registry.certificate": "root:root"
+}
+```
+
+**6. TLS CA Certificate**
+
+*   **Object:** TLS CA Certificate
+*   **Security Setting:**  `444` (Restrict permissions to read-only)
+*   **Closest Allowed Key Data
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.7 Ensure that registry certificate file ownership is set to root:root
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+H
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.8 Ensure that registry certificate file permissions are set to 444 or more restrictively
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+H
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.9 Ensure that TLS CA certificate file ownership is set to root:root
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+G
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.10 Ensure that TLS CA certificate file permissions are set to 444 or more restrictively
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+E
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.11 Ensure that Docker server certificate file ownership is set to root:root
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+E
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.12 Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+E
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+3.13 Ensure that the Docker server certificate key file ownership is set to root:root
+3.14 Ensure that the Docker server certificate key file permissions are set to 400
+3.15 Ensure that the Docker socket file ownership is set to root:docker
+3.16 Ensure that the Docker socket file permissions are set to 660 or more restrictively
+3.17 Ensure that the daemon.json file ownership is set to root:root
+3.18 Ensure that daemon.json file permissions are set to 644 or more restrictive
+3.19 Ensure that the /etc/default/docker file ownership is set to root:root
+3.20 Ensure that the /etc/default/docker file permissions are set to 644 or more restrictively
+3.21 Ensure that the /etc/sysconfig/docker file permissions are set to 644 or more restrictively
+3.22 Ensure that the /etc/sysconfig/docker file ownership is set to root:root
+3.23 Ensure that the Containerd socket file ownership is set to root:root
+3.24 Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "3.13": "/etc/default/docker",
+  "3.14": "/etc/docker",
+  "3.15": "/etc/sysconfig/docker",
+  "3.16": "/etc/sysconfig/docker",
+  "3.17": "/etc/docker/daemon.json",
+  "3.18": "/etc/docker/socket",
+  "3.19": "/etc/default/docker",
+  "3.20": "/etc/default/docker",
+  "3.21": "/etc/sysconfig/docker",
+  "3.22": "/etc/sysconfig/docker"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Return only JSON with every input ID as a key.
+3.13 Ensure that the Docker server certificate key file ownership is set to root:root
+3.14 Ensure that the Docker server certificate key file permissions are set to 400
+3.15 Ensure that the Docker socket file ownership is set to root:docker
+3.16 Ensure that the Docker socket file permissions are set to 660 or more restrictively
+3.17 Ensure that the daemon.json file ownership is set to root:root
+3.18 Ensure that daemon.json file permissions are set to 644 or more restrictive
+3.19 Ensure that the /etc/default/docker file ownership is set to root:root
+3.20 Ensure that the /etc/default/docker file permissions are set to 644 or more restrictively
+3.21 Ensure that the /etc/sysconfig/docker file permissions are set to 644 or more restrictively
+3.22 Ensure that the /etc/sysconfig/docker file ownership is set to root:root
+3.23 Ensure that the Containerd socket file ownership is set to root:root
+3.24 Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{
+  "3.13": "Docker server certificate key file ownership",
+  "3.14": "Docker server certificate key file permissions",
+  "3.15": "Docker socket file ownership",
+  "3.16": "Docker socket file permissions",
+  "3.17": "daemon.json file ownership",
+  "3.18": "daemon.json file permissions",
+  "3.19": " /etc/default/docker file ownership",
+  "3.20": " /etc/default/docker file permissions",
+  "3.21": " /etc/sysconfig/docker file ownership",
+  "3.22": " /etc/sysconfig/docker file permissions"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: /etc/default/docker, /etc/docker, /etc/docker/daemon.json, /etc/sysconfig/docker, Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+3.13 Ensure that the Docker server certificate key file ownership is set to root:root
+3.14 Ensure that the Docker server certificate key file permissions are set to 400
+3.15 Ensure that the Docker socket file ownership is set to root:docker
+3.16 Ensure that the Docker socket file permissions are set to 660 or more restrictively
+3.17 Ensure that the daemon.json file ownership is set to root:root
+3.18 Ensure that daemon.json file permissions are set to 644 or more restrictive
+3.19 Ensure that the /etc/default/docker file ownership is set to root:root
+3.20 Ensure that the /etc/default/docker file permissions are set to 644 or more restrictively
+3.21 Ensure that the /etc/sysconfig/docker file permissions are set to 644 or more restrictively
+3.22 Ensure that the /etc/sysconfig/docker file ownership is set to root:root
+3.23 Ensure that the Containerd socket file ownership is set to root:root
+3.24 Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this task step-by-step, focusing on the provided directives and identifying the relevant elements.  Since I don't have direct access to the system's configuration files, I'll rely on the descriptions and likely configurations.
+
+**Step 1: Understanding the Requirements**
+
+The instructions are focused on securing the Docker daemon and related components.  This involves controlling file ownership, permissions, and certificate management.
+
+**Step 2: Analysis of the Provided Files**
+
+*   **/etc/default/docker:**  This file controls the default Docker configuration. It's a broad setting that influences how Docker is installed and behaves.
+*   **/etc/docker:** This file contains the core Docker daemon configuration. It's the primary place to set security parameters.
+*   **/etc/docker/daemon.json:** This file is a JSON file that defines the daemon's configuration, including security settings.
+*   **Docker server certificate, Docker server private key, TLS CA certificate, containerd.sock, docker.service, docker.sock, docker.socket, registry certificates:** These are all related to the Docker daemon's security and communication.
+
+**Step 3: Classification and Mapping**
+
+Here's a breakdown of the objects and their corresponding elements, based on the provided directives:
+
+*   **3.13 Ensure that the Docker server certificate key file ownership is set to root:root:**
+    *   **Element:** Docker Server Certificate
+    *   **Object:**  The Docker Server Certificate itself.
+*   **3.14 Ensure that the Docker server certificate key file permissions are set to 400:**
+    *   **Element:** Docker Server Certificate Key File
+    *   **Object:** The Docker Server Certificate Key File.
+*   **3.15 Ensure that the Docker socket file ownership is set to root:docker:**
+    *   **Element:** Docker Socket File
+    *   **Object:** The Docker Socket File.
+*   **3.16 Ensure that the Docker socket file permissions are set to 660 or more restrictively:**
+    *   **Element:** Docker Socket File
+    *   **Object:** The Docker Socket File.
+*   **3.17 Ensure that the daemon.json file ownership is set to root:root:**
+    *   **Element:** daemon.json
+    *   **Object:** daemon.json
+*   **3.18 Ensure that daemon.json file permissions are set to 644 or more restrictive:**
+    *   **Element:** daemon.json
+    *   **Object:** daemon.json
+*   **3.19 Ensure that the /etc/default/docker file ownership is set to root:root:**
+    *   **Element:** /etc/default/docker file
+    *
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.18 Ensure that daemon.json file permissions are set to 644 or more restrictive
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.23 Ensure that the Containerd socket file ownership is set to root:root
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+H
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+3.24 Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+A: /etc/default/docker
+B: /etc/docker
+C: /etc/docker/daemon.json
+D: /etc/sysconfig/docker
+E: Docker server certificate
+F: Docker server private key
+G: TLS CA certificate
+H: containerd.sock
+I: docker.service
+J: docker.sock
+K: docker.socket
+L: registry certificates
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+H
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: COPY instruction, Docker content trust, Dockerfile secrets, HEALTHCHECK instruction, base images, container user, image vulnerability scanning, installed packages, package update instructions, setuid and setgid permissions, signed artifacts. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+4.1 Ensure that a user for the container has been created
+4.2 Ensure that containers use only trusted base images
+4.3 Ensure that unnecessary packages are not installed in the container
+4.4 Ensure images are scanned and rebuilt to include security patches
+4.5 Ensure Content trust for Docker is Enabled
+4.6 Ensure that HEALTHCHECK instructions have been added to container images
+4.7 Ensure update instructions are not used alone in Dockerfiles
+4.8 Ensure setuid and setgid permissions are removed
+4.9 Ensure that COPY is used instead of ADD in Dockerfiles
+4.10 Ensure secrets are not stored in Dockerfiles
+4.11 Ensure only verified packages are installed
+4.12 Ensure all signed artifacts are validated
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "4.1": "COPY instruction",
+  "4.2": "Docker content trust",
+  "4.3": "Dockerfile secrets",
+  "4.4": "HEALTHCHECK instruction",
+  "4.5": "base images",
+  "4.6": "image vulnerability scanning",
+  "4.7": "installed packages",
+  "4.8": "package update instructions",
+  "4.9": "setuid and setgid permissions",
+  "4.10": "signed artifacts",
+  "4.11": "update instructions",
+  "4.12": "COPY instruction"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: COPY instruction, Docker content trust, Dockerfile secrets, HEALTHCHECK instruction, base images, container user, image vulnerability scanning, installed packages, package update instructions, setuid and setgid permissions, signed artifacts. Return only JSON with every input ID as a key.
+4.1 Ensure that a user for the container has been created
+4.2 Ensure that containers use only trusted base images
+4.3 Ensure that unnecessary packages are not installed in the container
+4.4 Ensure images are scanned and rebuilt to include security patches
+4.5 Ensure Content trust for Docker is Enabled
+4.6 Ensure that HEALTHCHECK instructions have been added to container images
+4.7 Ensure update instructions are not used alone in Dockerfiles
+4.8 Ensure setuid and setgid permissions are removed
+4.9 Ensure that COPY is used instead of ADD in Dockerfiles
+4.10 Ensure secrets are not stored in Dockerfiles
+4.11 Ensure only verified packages are installed
+4.12 Ensure all signed artifacts are validated
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"4.1":"user creation","4.2":"trusted base images","4.3":"no unnecessary packages","4.4":"image vulnerability scanning","4.5":"Content trust for Docker","4.6":"HEALTHCHECK instructions","4.7":"update instructions not used alone","4.8":"setuid and setgid permissions removed","4.9":"COPY instead of ADD","4.10":"secrets not stored in Dockerfiles","4.11":"verified packages only","4.12":"validated signed artifacts"}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: COPY instruction, Docker content trust, Dockerfile secrets, HEALTHCHECK instruction, base images, container user, image vulnerability scanning, installed packages, package update instructions, setuid and setgid permissions, signed artifacts. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+4.1 Ensure that a user for the container has been created
+4.2 Ensure that containers use only trusted base images
+4.3 Ensure that unnecessary packages are not installed in the container
+4.4 Ensure images are scanned and rebuilt to include security patches
+4.5 Ensure Content trust for Docker is Enabled
+4.6 Ensure that HEALTHCHECK instructions have been added to container images
+4.7 Ensure update instructions are not used alone in Dockerfiles
+4.8 Ensure setuid and setgid permissions are removed
+4.9 Ensure that COPY is used instead of ADD in Dockerfiles
+4.10 Ensure secrets are not stored in Dockerfiles
+4.11 Ensure only verified packages are installed
+4.12 Ensure all signed artifacts are validated
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this task step-by-step, focusing on the requested elements and creating a JSON mapping for each ID.  I'll assume we're dealing with a typical container orchestration environment (like Kubernetes).
+
+**Understanding the Requirements**
+
+*   **Object Secured:**  The core of the task is identifying what's being protected. This could be a specific service, a specific application, or a specific data set.
+*   **Security Setting:**  This refers to the security posture of the container – whether it's hardened, minimal, or vulnerable.
+*   **Key Data Element:**  This is the specific piece of information that's critical for security – a vulnerability scan result, a specific configuration, or a signed artifact.
+*   **Instructions:**  We're using the provided elements to fulfill each requirement.
+
+**Classification & Mapping**
+
+Here's the breakdown, with JSON output for each ID:
+
+1.  **4.1 Ensure that a user for the container has been created:**
+
+    *   **Object Secured:** User
+    *   **Security Setting:**  High (requires user creation)
+    *   **Key Data Element:**  User ID (or a unique identifier)
+    *   **Instructions:** `base images`, `setuid and setgid permissions`, `signed artifacts`
+
+2.  **4.2 Ensure that containers use only trusted base images:**
+
+    *   **Object Secured:** Base Image
+    *   **Security Setting:** High (trustworthy base images)
+    *   **Key Data Element:** Base Image Name (e.g., `ubuntu:latest`, `alpine:latest`)
+    *   **Instructions:** `Dockerfile secrets`, `base images`
+
+3.  **4.3 Ensure that unnecessary packages are not installed in the container:**
+
+    *   **Object Secured:** Container Contents
+    *   **Security Setting:** Medium (minimalism)
+    *   **Key Data Element:** Package List (or a list of packages)
+    *   **Instructions:** `package update instructions`, `installed packages`, `package vulnerability scanning`
+
+4.  **4.4 Ensure images are scanned and rebuilt to include security patches:**
+
+    *   **Object Secured:** Image
+    *   **Security Setting:** High (security patches are critical)
+    *   **Key Data Element:** Image Scan Results (e.g., vulnerability scan report)
+    *   **Instructions:** `image vulnerability scanning`, `rebuild images`
+
+5.  **4.5 Ensure Content trust for Docker is Enabled:**
+
+    *   **Object Secured:** Docker Content Trust
+    *   **Security Setting:** High (critical for security)
+    *   **Key Data Element:**  Content Trust Configuration (e.g., `docker trust` setting)
+    *   **Instructions:** `
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+4.11 Ensure only verified packages are installed
+A: COPY instruction
+B: Docker content trust
+C: Dockerfile secrets
+D: HEALTHCHECK instruction
+E: base images
+F: container user
+G: image vulnerability scanning
+H: installed packages
+I: package update instructions
+J: setuid and setgid permissions
+K: signed artifacts
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+5.1 Ensure swarm mode is not Enabled, if not needed
+5.2 Ensure that, if applicable, an AppArmor Profile is enabled
+5.3 Ensure that, if applicable, SELinux security options are set
+5.4 Ensure that Linux kernel capabilities are restricted within containers
+5.5 Ensure that privileged containers are not used
+5.6 Ensure sensitive host system directories are not mounted on containers
+5.7 Ensure sshd is not run within containers
+5.8 Ensure privileged ports are not mapped within containers
+5.9 Ensure that only needed ports are open on the container
+5.10 Ensure that the host's network namespace is not shared
+5.11 Ensure that the memory usage for containers is limited
+5.12 Ensure that CPU priority is set appropriately on containers
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "5.1": "AppArmor profile",
+  "5.2": "AppArmor profile",
+  "5.3": "SELinux options",
+  "5.4": "Linux capabilities",
+  "5.5": "Linux capabilities",
+  "5.6": "privileged containers",
+  "5.7": "sshd",
+  "5.8": "privileged ports",
+  "5.9": "ports",
+  "5.10": "network namespace",
+  "5.11": "memory limit",
+  "5.12": "CPU priority"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return only JSON with every input ID as a key.
+5.1 Ensure swarm mode is not Enabled, if not needed
+5.2 Ensure that, if applicable, an AppArmor Profile is enabled
+5.3 Ensure that, if applicable, SELinux security options are set
+5.4 Ensure that Linux kernel capabilities are restricted within containers
+5.5 Ensure that privileged containers are not used
+5.6 Ensure sensitive host system directories are not mounted on containers
+5.7 Ensure sshd is not run within containers
+5.8 Ensure privileged ports are not mapped within containers
+5.9 Ensure that only needed ports are open on the container
+5.10 Ensure that the host's network namespace is not shared
+5.11 Ensure that the memory usage for containers is limited
+5.12 Ensure that CPU priority is set appropriately on containers
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"5.1":"Ensure swarm mode is not Enabled", "5.2":"Ensure that, if applicable, an AppArmor Profile is enabled", "5.3":"Ensure that, if applicable, SELinux security options are set", "5.4":"Ensure that Linux kernel capabilities are restricted within containers", "5.5":"Ensure that privileged containers are not used", "5.6":"Ensure sensitive host system directories are not mounted on containers", "5.7":"Ensure sshd is not run within containers", "5.8":"Ensure privileged ports are not mapped within containers", "5.9":"Ensure that only needed ports are open on the container", "5.10":"Ensure that the host's network namespace is not shared", "5.11":"Ensure that the memory usage for containers is limited", "5.12":"Ensure CPU priority is set appropriately on containers"}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+5.1 Ensure swarm mode is not Enabled, if not needed
+5.2 Ensure that, if applicable, an AppArmor Profile is enabled
+5.3 Ensure that, if applicable, SELinux security options are set
+5.4 Ensure that Linux kernel capabilities are restricted within containers
+5.5 Ensure that privileged containers are not used
+5.6 Ensure sensitive host system directories are not mounted on containers
+5.7 Ensure sshd is not run within containers
+5.8 Ensure privileged ports are not mapped within containers
+5.9 Ensure that only needed ports are open on the container
+5.10 Ensure that the host's network namespace is not shared
+5.11 Ensure that the memory usage for containers is limited
+5.12 Ensure that CPU priority is set appropriately on containers
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this security configuration request step-by-step, focusing on the provided elements and applying the given constraints.  I'll provide a JSON mapping for each ID, reflecting the intended security measures.
+
+**Important Note:**  This is a *conceptual* mapping.  The *actual* implementation will depend on the specific AppArmor, SELinux, and container runtime configurations.
+
+Here's the breakdown:
+
+1.  **5.1 Ensure swarm mode is not Enabled, if not needed**
+    *   **Element:** `swarm mode`
+    *   **Mapping:**  `false`
+
+2.  **5.2 Ensure that, if applicable, an AppArmor Profile is enabled**
+    *   **Element:** `AppArmor Profile`
+    *   **Mapping:** `true`
+
+3.  **5.3 Ensure that, if applicable, SELinux security options are set**
+    *   **Element:** `SELinux options`
+    *   **Mapping:** `true`
+
+4.  **5.4 Ensure that Linux kernel capabilities are restricted within containers**
+    *   **Element:** `Linux capabilities`
+    *   **Mapping:** `true`
+
+5.  **5.5 Ensure that privileged containers are not used**
+    *   **Element:** `privileged containers`
+    *   **Mapping:** `false`
+
+6.  **5.6 Ensure sensitive host system directories are not mounted on containers**
+    *   **Element:** `host devices`
+    *   **Mapping:** `false`
+
+7.  **5.7 Ensure sshd is not run within containers**
+    *   **Element:** `sshd`
+    *   **Mapping:** `false`
+
+8.  **5.8 Ensure privileged ports are not mapped within containers**
+    *   **Element:** `privileged ports`
+    *   **Mapping:** `false`
+
+9.  **5.9 Ensure that only needed ports are open on the container**
+    *   **Element:** `ports`
+    *   **Mapping:** `true` (This is a general principle, but crucial)
+
+10. **5.10 Ensure that the host's network namespace is not shared**
+    *   **Element:** `host interface binding`
+    *   **Mapping:** `false`
+
+11. **5.11 Ensure that the memory usage for containers is limited**
+    *   **Element:** `memory limit`
+    *   **Mapping:** `true` (This is a general principle, but crucial)
+
+12. **5.12 Ensure that CPU priority is set appropriately on containers**
+    *   **Element:** `CPU priority`
+    *   **Mapping:** `true` (This is a general principle, but
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+5.8 Ensure privileged ports are not mapped within containers
+A: AppArmor profile
+B: CPU priority
+C: IPC namespace
+D: Linux capabilities
+E: PID limit
+F: SELinux options
+G: UTS namespace
+H: additional privileges
+I: cgroups
+J: container health
+K: container ports
+L: container seccomp profile
+M: default bridge network
+N: docker exec privileges
+O: docker exec user
+P: docker.sock
+Q: host devices
+R: host interface binding
+S: image versions
+T: memory limit
+U: mount propagation
+V: network namespace
+W: privileged containers
+X: process namespace
+Y: restart policy
+Z: root filesystem
+[: sensitive host mounts
+\: sshd
+]: swarm mode
+^: ulimit
+_: user namespaces
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+5.9 Ensure that only needed ports are open on the container
+A: AppArmor profile
+B: CPU priority
+C: IPC namespace
+D: Linux capabilities
+E: PID limit
+F: SELinux options
+G: UTS namespace
+H: additional privileges
+I: cgroups
+J: container health
+K: container ports
+L: container seccomp profile
+M: default bridge network
+N: docker exec privileges
+O: docker exec user
+P: docker.sock
+Q: host devices
+R: host interface binding
+S: image versions
+T: memory limit
+U: mount propagation
+V: network namespace
+W: privileged containers
+X: process namespace
+Y: restart policy
+Z: root filesystem
+[: sensitive host mounts
+\: sshd
+]: swarm mode
+^: ulimit
+_: user namespaces
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+5.13 Ensure that the container's root filesystem is mounted as read only
+5.14 Ensure that incoming container traffic is bound to a specific host interface
+5.15 Ensure that the 'on-failure' container restart policy is set to '5'
+5.16 Ensure that the host's process namespace is not shared
+5.17 Ensure that the host's IPC namespace is not shared
+5.18 Ensure that host devices are not directly exposed to containers
+5.19 Ensure that the default ulimit is overwritten at runtime if needed
+5.20 Ensure mount propagation mode is not set to shared
+5.21 Ensure that the host's UTS namespace is not shared
+5.22 Ensure the default seccomp profile is not Disabled
+5.23 Ensure that docker exec commands are not used with the privileged option
+5.24 Ensure that docker exec commands are not used with the user=root option
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "5.13": "AppArmor profile",
+  "5.14": "CPU priority",
+  "5.15": "SELinux options",
+  "5.16": "UTS namespace",
+  "5.17": "host devices",
+  "5.18": "host interface binding",
+  "5.19": "limit",
+  "5.20": "mount propagation",
+  "5.21": "uts namespace",
+  "5.22": "seccomp profile",
+  "5.23": "docker.sock",
+  "5.24": "user namespaces"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return only JSON with every input ID as a key.
+5.13 Ensure that the container's root filesystem is mounted as read only
+5.14 Ensure that incoming container traffic is bound to a specific host interface
+5.15 Ensure that the 'on-failure' container restart policy is set to '5'
+5.16 Ensure that the host's process namespace is not shared
+5.17 Ensure that the host's IPC namespace is not shared
+5.18 Ensure that host devices are not directly exposed to containers
+5.19 Ensure that the default ulimit is overwritten at runtime if needed
+5.20 Ensure mount propagation mode is not set to shared
+5.21 Ensure that the host's UTS namespace is not shared
+5.22 Ensure the default seccomp profile is not Disabled
+5.23 Ensure that docker exec commands are not used with the privileged option
+5.24 Ensure that docker exec commands are not used with the user=root option
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"5.13":"on-failure","5.14":"specific host interface","5.15":"5","5.16":"not directly exposed","5.17":"not shared","5.18":"not shared","5.19":"override ulimit","5.20":"not shared","5.21":"not shared","5.22":"not disabled","5.23":"not privileged","5.24":"not used"}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+5.13 Ensure that the container's root filesystem is mounted as read only
+5.14 Ensure that incoming container traffic is bound to a specific host interface
+5.15 Ensure that the 'on-failure' container restart policy is set to '5'
+5.16 Ensure that the host's process namespace is not shared
+5.17 Ensure that the host's IPC namespace is not shared
+5.18 Ensure that host devices are not directly exposed to containers
+5.19 Ensure that the default ulimit is overwritten at runtime if needed
+5.20 Ensure mount propagation mode is not set to shared
+5.21 Ensure that the host's UTS namespace is not shared
+5.22 Ensure the default seccomp profile is not Disabled
+5.23 Ensure that docker exec commands are not used with the privileged option
+5.24 Ensure that docker exec commands are not used with the user=root option
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down each recommendation and map the requested elements to the most appropriate response.  I'll provide a JSON mapping for each, focusing on the core elements.
+
+```json
+{
+  "5.13": "cgroups",
+  "5.14": "cgroups",
+  "5.15": "cgroups",
+  "5.16": "host devices",
+  "5.17": "host interfaces",
+  "5.18": "host devices",
+  "5.19": "ulimit",
+  "5.20": "mount propagation",
+  "5.21": "uts namespace",
+  "5.22": "seccomp profile",
+  "5.23": "docker exec",
+  "5.24": "docker exec"
+}
+```
+
+**Explanation of Choices:**
+
+*   **5.13: cgroups:**  This is the *primary* mechanism for controlling resource limits and isolation for containers.
+*   **5.14: cgroups:**  Similar to 5.13, cgroups are fundamental for container isolation.
+*   **5.15: cgroups:**  Cgroups are essential for resource management.
+*   **5.16: host devices:**  This directly addresses the requirement of not directly exposing host devices to containers.
+*   **5.17: host interfaces:**  This is a direct response to the requirement of not sharing host interfaces.
+*   **5.18: host devices:**  This is a direct response to the requirement of not sharing host devices.
+*   **5.19: ulimit:**  This is the standard mechanism for setting limits on processes running within containers.
+*   **5.20: mount propagation:**  This is a critical security measure to prevent container filesystem exposure.
+*   **5.21: ulimit:**  This is the standard mechanism for setting limits on processes running within containers.
+*   **5.22: seccomp profile:**  This is the mechanism for controlling the security of the container's process space.
+*   **5.23: docker exec:**  This is the command used to execute commands *within* a container.
+*   **5.24: docker exec:**  This is the command used to execute commands *within* a container.
+
+**Important Notes:**
+
+*   **Context is Key:**  The *best* response will always depend on the specific system configuration and the overall security goals.
+*   **Specificity:** I've aimed for the most direct and relevant elements.
+*   **Potential for Ambiguity:**  Some of these elements can have multiple ways to achieve the desired outcome.  I'
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+5.22 Ensure the default seccomp profile is not Disabled
+A: AppArmor profile
+B: CPU priority
+C: IPC namespace
+D: Linux capabilities
+E: PID limit
+F: SELinux options
+G: UTS namespace
+H: additional privileges
+I: cgroups
+J: container health
+K: container ports
+L: container seccomp profile
+M: default bridge network
+N: docker exec privileges
+O: docker exec user
+P: docker.sock
+Q: host devices
+R: host interface binding
+S: image versions
+T: memory limit
+U: mount propagation
+V: network namespace
+W: privileged containers
+X: process namespace
+Y: restart policy
+Z: root filesystem
+[: sensitive host mounts
+\: sshd
+]: swarm mode
+^: ulimit
+_: user namespaces
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+A
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+5.25 Ensure that cgroup usage is confirmed
+5.26 Ensure that the container is restricted from acquiring additional privileges
+5.27 Ensure that container health is checked at runtime
+5.28 Ensure that Docker commands always make use of the latest version of their image
+5.29 Ensure that the PIDs cgroup limit is used
+5.30 Ensure that Docker's default bridge "docker0" is not used
+5.31 Ensure that the host's user namespaces are not shared
+5.32 Ensure that the Docker socket is not mounted inside any containers
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "5.25": "AppArmor profile",
+  "5.26": "CPU priority",
+  "5.27": "Linux capabilities",
+  "5.28": "Docker exec privileges",
+  "5.29": "Docker.sock",
+  "5.30": "Cgroup usage",
+  "5.31": "Container health",
+  "5.32": "Docker image version"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Return only JSON with every input ID as a key.
+5.25 Ensure that cgroup usage is confirmed
+5.26 Ensure that the container is restricted from acquiring additional privileges
+5.27 Ensure that container health is checked at runtime
+5.28 Ensure that Docker commands always make use of the latest version of their image
+5.29 Ensure that the PIDs cgroup limit is used
+5.30 Ensure that Docker's default bridge "docker0" is not used
+5.31 Ensure that the host's user namespaces are not shared
+5.32 Ensure that the Docker socket is not mounted inside any containers
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"5.25":"cgroup usage","5.26":"container restrictions","5.27":"container health","5.28":"image version","5.29":"pid cgroup limit","5.30":"docker0 not used","5.31":"host user namespaces","5.32":"docker socket not mounted inside containers"}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: AppArmor profile, CPU priority, IPC namespace, Linux capabilities, PID limit, SELinux options, UTS namespace, additional privileges, cgroups, container health, container ports, container seccomp profile, default bridge network, docker exec privileges, docker exec user, docker.sock, host devices, host interface binding, image versions, memory limit, mount propagation, network namespace, privileged containers, process namespace, restart policy, root filesystem, sensitive host mounts, sshd, swarm mode, ulimit, user namespaces. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+5.25 Ensure that cgroup usage is confirmed
+5.26 Ensure that the container is restricted from acquiring additional privileges
+5.27 Ensure that container health is checked at runtime
+5.28 Ensure that Docker commands always make use of the latest version of their image
+5.29 Ensure that the PIDs cgroup limit is used
+5.30 Ensure that Docker's default bridge "docker0" is not used
+5.31 Ensure that the host's user namespaces are not shared
+5.32 Ensure that the Docker socket is not mounted inside any containers
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this security policy checklist and map each ID to the most appropriate element name.  I'll provide a JSON mapping for each ID, focusing on the core elements you've listed.
+
+```json
+{
+  "5.25": "cgroup usage",
+  "5.26": "container privileges restriction",
+  "5.27": "container health check",
+  "5.28": "image version consistency",
+  "5.29": "cgroup limit usage",
+  "5.30": "bridge network usage",
+  "5.31": "host namespace sharing",
+  "5.32": "Docker socket mounting"
+}
+```
+
+**Explanation of Choices:**
+
+*   **5.25: cgroup usage:**  This directly relates to cgroup management, a fundamental security mechanism for resource isolation.
+*   **5.26: container privileges restriction:**  This is a core security principle – limiting container capabilities to prevent malicious code from running.
+*   **5.27: container health check:**  Runtime health checks are a critical component of ensuring container stability and preventing issues from propagating.
+*   **5.28: image version consistency:**  Ensuring the use of the latest image versions minimizes vulnerabilities.
+*   **5.29: cgroup limit usage:**  This is a direct measure of cgroup resource limits, a key security control.
+*   **5.30: bridge network usage:**  The default bridge network is often a target for attacks, so restricting its use is a security best practice.
+*   **5.31: host namespace sharing:**  Sharing host namespaces can introduce security risks, so limiting this is important.
+*   **5.32: Docker socket mounting:**  Mounting the Docker socket inside containers is a significant security risk.
+
+Let me know if you'd like me to elaborate on any of these mappings or provide more detail on a specific element!
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+5.30 Ensure that Docker's default bridge "docker0" is not used
+A: AppArmor profile
+B: CPU priority
+C: IPC namespace
+D: Linux capabilities
+E: PID limit
+F: SELinux options
+G: UTS namespace
+H: additional privileges
+I: cgroups
+J: container health
+K: container ports
+L: container seccomp profile
+M: default bridge network
+N: docker exec privileges
+O: docker exec user
+P: docker.sock
+Q: host devices
+R: host interface binding
+S: image versions
+T: memory limit
+U: mount propagation
+V: network namespace
+W: privileged containers
+X: process namespace
+Y: restart policy
+Z: root filesystem
+[: sensitive host mounts
+\: sshd
+]: swarm mode
+^: ulimit
+_: user namespaces
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+C
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Choose the key data element for this CIS recommendation. Reply with one letter only.
+5.32 Ensure that the Docker socket is not mounted inside any containers
+A: AppArmor profile
+B: CPU priority
+C: IPC namespace
+D: Linux capabilities
+E: PID limit
+F: SELinux options
+G: UTS namespace
+H: additional privileges
+I: cgroups
+J: container health
+K: container ports
+L: container seccomp profile
+M: default bridge network
+N: docker exec privileges
+O: docker exec user
+P: docker.sock
+Q: host devices
+R: host interface binding
+S: image versions
+T: memory limit
+U: mount propagation
+V: network namespace
+W: privileged containers
+X: process namespace
+Y: restart policy
+Z: root filesystem
+[: sensitive host mounts
+\: sshd
+]: swarm mode
+^: ulimit
+_: user namespaces
+*Prompt Type*
+zero-shot retry
+*LLM Output*
+A
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: container sprawl, image sprawl. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+6.1 Ensure that image sprawl is avoided
+6.2 Ensure that container sprawl is avoided
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "6.1": "image sprawl",
+  "6.2": "container sprawl"
+}
+```
+
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: container sprawl, image sprawl. Return only JSON with every input ID as a key.
+6.1 Ensure that image sprawl is avoided
+6.2 Ensure that container sprawl is avoided
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{
+  "6.1": "image sprawl",
+  "6.2": "container sprawl"
+}
+```
+
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: container sprawl, image sprawl. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+6.1 Ensure that image sprawl is avoided
+6.2 Ensure that container sprawl is avoided
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break this down step-by-step. I need the recommendations to do this. Please provide the recommendations you want me to analyze.
+
+Once you provide the recommendations, I will:
+
+1.  **Analyze each recommendation:**  I'll identify the object being secured, consider the security setting, and determine the closest allowed key data element.
+2.  **Categorize:**  I'll classify each ID as either "Container Sprawl" or "Image Sprawl".
+3.  **Output JSON:**  I'll return a JSON object containing a list of IDs, each mapped to its corresponding category.
+
+**Waiting for your recommendations.**
+
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Identify the key data element for each CIS recommendation. Use only these element names: management plane traffic, swarm CA certificates, swarm auto-lock key, swarm manager auto-lock, swarm manager nodes, swarm node certificates, swarm overlay networks, swarm secrets, swarm service interface. Return one JSON object with requirement IDs as keys and element names as values. Include every ID once. No extra text.
+7.1 Ensure that the minimum number of manager nodes have been created in a swarm
+7.2 Ensure that swarm services are bound to a specific host interface
+7.3 Ensure that all Docker swarm overlay networks are encrypted
+7.4 Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster
+7.5 Ensure that swarm manager is run in auto-lock mode
+7.6 Ensure that the swarm manager auto-lock key is rotated periodically
+7.7 Ensure that node certificates are rotated as appropriate
+7.8 Ensure that CA certificates are rotated as appropriate
+7.9 Ensure that management plane traffic is separated from data plane traffic
+*Prompt Type*
+zero-shot
+*LLM Output*
+```json
+{
+  "7.1": "management plane traffic",
+  "7.2": "swarm CA certificates",
+  "7.3": "swarm auto-lock key",
+  "7.4": "swarm manager auto-lock",
+  "7.5": "swarm manager nodes",
+  "7.6": "swarm node certificates",
+  "7.7": "swarm secrets",
+  "7.8": "CA certificates",
+  "7.9": "management plane traffic"
+}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+Assign each recommendation to one allowed key data element. Example: 9.1 Set a file owner; 9.2 Restrict file permissions. Allowed names: file ownership, file permissions. Example output: {"9.1":"file ownership","9.2":"file permissions"}. Now use only these names: management plane traffic, swarm CA certificates, swarm auto-lock key, swarm manager auto-lock, swarm manager nodes, swarm node certificates, swarm overlay networks, swarm secrets, swarm service interface. Return only JSON with every input ID as a key.
+7.1 Ensure that the minimum number of manager nodes have been created in a swarm
+7.2 Ensure that swarm services are bound to a specific host interface
+7.3 Ensure that all Docker swarm overlay networks are encrypted
+7.4 Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster
+7.5 Ensure that swarm manager is run in auto-lock mode
+7.6 Ensure that the swarm manager auto-lock key is rotated periodically
+7.7 Ensure that node certificates are rotated as appropriate
+7.8 Ensure that CA certificates are rotated as appropriate
+7.9 Ensure that management plane traffic is separated from data plane traffic
+*Prompt Type*
+few-shot
+*LLM Output*
+```json
+{"7.1":"management plane traffic","7.2":"swarm CA certificates","7.3":"swarm auto-lock key","7.4":"swarm node certificates","7.5":"swarm manager auto-lock","7.6":"swarm manager auto-lock key","7.7":"node certificates","7.8":"CA certificates","7.9":"management plane traffic"}
+```
+Document: docker-cis-v2
+
+*LLM Name*
+google/gemma-3-1b-it
+*Prompt Used*
+For each recommendation, identify the object being secured, consider the security setting, and choose the closest allowed key data element. Use only: management plane traffic, swarm CA certificates, swarm auto-lock key, swarm manager auto-lock, swarm manager nodes, swarm node certificates, swarm overlay networks, swarm secrets, swarm service interface. Work through the classification step by step, then return only the final JSON mapping each ID to one element name. Include every ID.
+7.1 Ensure that the minimum number of manager nodes have been created in a swarm
+7.2 Ensure that swarm services are bound to a specific host interface
+7.3 Ensure that all Docker swarm overlay networks are encrypted
+7.4 Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster
+7.5 Ensure that swarm manager is run in auto-lock mode
+7.6 Ensure that the swarm manager auto-lock key is rotated periodically
+7.7 Ensure that node certificates are rotated as appropriate
+7.8 Ensure that CA certificates are rotated as appropriate
+7.9 Ensure that management plane traffic is separated from data plane traffic
+*Prompt Type*
+chain-of-thought
+*LLM Output*
+Okay, let's break down this classification step-by-step, focusing on the provided management plane traffic, security settings, and key data elements.  I'll provide a JSON mapping for each ID, based on the instructions.
+
+**Important Note:**  Without the actual *content* of the management plane traffic, the classification is based on the *description* of the settings.  I'll assume a reasonable interpretation of these settings.
+
+Here's the JSON mapping:
+
+```json
+{
+  "7.1": "swarm manager nodes",
+  "7.2": "swarm manager nodes",
+  "7.3": "swarm manager nodes",
+  "7.4": "swarm manager nodes",
+  "7.5": "swarm manager nodes",
+  "7.6": "swarm manager nodes",
+  "7.7": "swarm manager nodes",
+  "7.8": "swarm manager nodes"
+}
+```
+
+**Explanation of Choices:**
+
+*   **7.1: `swarm manager nodes`**:  This is the most direct and fundamental element.  The core of the swarm management infrastructure is the nodes themselves.
+*   **7.2: `swarm manager nodes`**:  This is also a core element, as the swarm manager itself is a node.
+*   **7.3: `swarm manager nodes`**:  The swarm manager is a critical component.
+*   **7.4: `swarm manager nodes`**:  Ensuring encryption of overlay networks is a key security aspect.
+*   **7.5: `swarm manager nodes`**:  Auto-lock key management is a core operational feature.
+*   **7.6: `swarm manager nodes`**:  Rotation of CA certificates and secret management commands are essential for security.
+*   **7.7: `swarm manager nodes`**:  The swarm manager is the central point of control.
+*   **7.8: `swarm manager nodes`**:  The swarm manager is the core component.
+
+**Disclaimer:**  This is based on the *description* of the provided instructions.  A complete and accurate classification would require the actual management plane traffic data.  I've prioritized the most relevant elements based on the given context.
+Document: docker-cis-v2
+

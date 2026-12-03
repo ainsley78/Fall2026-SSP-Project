@@ -1,0 +1,29 @@
+/etc/containerd/config.toml,Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml
+/etc/default/docker,Ensure auditing is configured for Docker files and directories - /etc/default/docker
+/etc/default/docker,Ensure auditing is configured for Docker files and directories - docker.socket
+/etc/docker/daemon.json,Ensure auditing is configured for Docker files and directories - /etc/default/docker
+/etc/docker/daemon.json,Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+/etc/sysconfig/docker,Ensure auditing is configured for Docker files and directories - containerd.sock
+/usr/bin/containerd,Ensure auditing is configured for Docker files and directories - /etc/docker/daemon.json
+/usr/bin/containerd,Ensure auditing is configured for Docker files and directories - containerd.sock
+/usr/bin/containerd-shim,Ensure auditing is configured for Docker files and directories - /etc/containerd/config.toml
+/usr/bin/containerd-shim,Ensure auditing is configured for Docker files and directories - docker.sock
+Docker client authorization,Ensure centralized and remote logging is configured
+Docker daemon,Ensure containers are restricted from acquiring new privileges
+additional privileges,Ensure centralized and remote logging is configured
+base device size,Ensure the default cgroup usage has been confirmed
+cgroups,Ensure containers are restricted from acquiring new privileges
+daemon logging level,Ensure TLS authentication for Docker daemon is configured
+daemon logging level,Ensure devicemapper storage driver is not used
+daemon logging level,Ensure live restore is enabled
+daemon seccomp profile,Enable user namespace support
+daemon seccomp profile,Ensure TLS authentication for Docker daemon is configured
+daemon seccomp profile,Ensure that experimental features are not implemented in production
+daemon seccomp profile,Ensure the default ulimit is configured appropriately
+default bridge network,Enable user namespace support
+default bridge network,Ensure the default ulimit is configured appropriately
+devicemapper storage driver,Ensure the default cgroup usage has been confirmed
+experimental features,Ensure that experimental features are not implemented in production
+live restore,Ensure live restore is enabled
+user namespaces,Ensure Userland Proxy is Disabled
+userland proxy,Ensure Userland Proxy is Disabled
